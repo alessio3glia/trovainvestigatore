@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Massa un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Massa la rilascia la Prefettura di Massa-Carrara.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
+
 ## Per tipo di indagine a Massa
 
 - [Bonifica microspie](/indagini/bonifica-microspie/massa)
 - [Indagini difensive](/indagini/indagini-difensive/massa)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/massa)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/massa)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/massa)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/massa)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/massa)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/massa)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/massa)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/massa)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/massa)
+- [Stalking](/indagini/investigatore-per-stalking/massa)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/massa)
 
 ## Scegliere un investigatore a Massa
 

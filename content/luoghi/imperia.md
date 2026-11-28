@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Imperia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Imperia la rilascia la Prefettura di Imperia.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Liguria](/regioni/liguria).
+
 ## Per tipo di indagine ad Imperia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/imperia)
 - [Indagini difensive](/indagini/indagini-difensive/imperia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/imperia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/imperia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/imperia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/imperia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/imperia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/imperia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/imperia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/imperia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/imperia)
+- [Stalking](/indagini/investigatore-per-stalking/imperia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/imperia)
 
 ## Le verifiche da fare
 

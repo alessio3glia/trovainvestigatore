@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Taranto un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Taranto la rilascia la Prefettura di Taranto.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine a Taranto
 
 - [Bonifica microspie](/indagini/bonifica-microspie/taranto)
 - [Indagini difensive](/indagini/indagini-difensive/taranto)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/taranto)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/taranto)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/taranto)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/taranto)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/taranto)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/taranto)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/taranto)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/taranto)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/taranto)
+- [Stalking](/indagini/investigatore-per-stalking/taranto)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/taranto)
 
 ## Scegliere un investigatore a Taranto
 

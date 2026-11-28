@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Catania un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Catania la rilascia la Prefettura di Catania.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine a Catania
 
 - [Bonifica microspie](/indagini/bonifica-microspie/catania)
 - [Indagini difensive](/indagini/indagini-difensive/catania)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/catania)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/catania)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/catania)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/catania)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/catania)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/catania)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/catania)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/catania)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/catania)
+- [Stalking](/indagini/investigatore-per-stalking/catania)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/catania)
 
 ## Le verifiche da fare
 

@@ -46,10 +46,14 @@ Il quadro completo è nella scheda [affidamento figli](/indagini/investigatore-p
 
 Chiedi all’istituto numero e data della licenza e verifica che sia stata rilasciata da la Prefettura di Pescara o da un’altra Prefettura, e che copra le indagini per affidamento figli.
 
-## Le tariffe a Pescara
+## Investigatori in Abruzzo
+
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/63/2025-10/elenco-istituti-investigazione.pdf) (pubblicato nell’ottobre 2025) gli istituti autorizzati con sede nella provincia sono 18, comprese le società di informazioni commerciali.
+
+## I costi
 
 Di solito 50–90 € l’ora più IVA per agente, 500–1.200 € al giorno, più spese: [le tariffe](/guide/quanto-costa-un-investigatore-privato).
 
 ## Ti mettiamo in contatto
 
-Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.
+Compila il modulo con i tuoi dati e il tipo di indagine: selezioniamo per te istituti autorizzati adatti al caso, anche a Pescara. Non inserire dati della persona da controllare.

@@ -48,7 +48,7 @@ Chiedi all’istituto numero e data della licenza e verifica che sia stata rilas
 
 ## Quanti investigatori ci sono a Firenze
 
-In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/0/2026-01/elenco-istituti-investigazioni-al-12.1.2026.pdf) (aggiornato al 12 gennaio 2026) gli istituti autorizzati con sede nella provincia sono 28. In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Quanto costa
 

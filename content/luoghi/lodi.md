@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato a Lodi
 
-**Per lavorare a Lodi un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Lodi la rilascia la Prefettura di Lodi.** In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
+**Per lavorare a Lodi un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Lodi la rilascia la Prefettura di Lodi.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/91/2024-06/istituti_di_investigazione_e_informazioni_commerciali.pdf) (pubblicato nel giugno 2024) gli istituti autorizzati con sede nella provincia sono 2, comprese le società di informazioni commerciali. In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lombardia](/regioni/lombardia).
 
 ## Per tipo di indagine a Lodi
 
 - [Bonifica microspie](/indagini/bonifica-microspie/lodi)
 - [Indagini difensive](/indagini/indagini-difensive/lodi)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/lodi)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/lodi)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/lodi)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/lodi)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/lodi)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/lodi)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/lodi)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/lodi)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/lodi)
+- [Stalking](/indagini/investigatore-per-stalking/lodi)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/lodi)
 
 ## Come scegliere
 

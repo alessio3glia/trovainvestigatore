@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato ad Udine
 
-**Per lavorare ad Udine un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Udine la rilascia la Prefettura di Udine.**
+**Per lavorare ad Udine un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Udine la rilascia la Prefettura di Udine.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/13/2026-06/elenco-istituti-di-investigazione-provincia-udine-aggiornato-al-15-giugno-2026.pdf) (aggiornato al 15 giugno 2026) gli istituti autorizzati con sede nella provincia sono 10, comprese le società di informazioni commerciali.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Friuli Venezia Giulia](/regioni/friuli-venezia-giulia).
 
 ## Per tipo di indagine ad Udine
 
 - [Bonifica microspie](/indagini/bonifica-microspie/udine)
 - [Indagini difensive](/indagini/indagini-difensive/udine)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/udine)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/udine)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/udine)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/udine)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/udine)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/udine)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/udine)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/udine)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/udine)
+- [Stalking](/indagini/investigatore-per-stalking/udine)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/udine)
 
 ## Scegliere un investigatore ad Udine
 

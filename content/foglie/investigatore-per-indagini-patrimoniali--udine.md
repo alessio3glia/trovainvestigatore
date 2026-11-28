@@ -47,10 +47,14 @@ Il quadro completo è nella scheda [indagini patrimoniali](/indagini/investigato
 
 Un istituto serio indica subito gli estremi della licenza. Per le sedi di Udine è competente la Prefettura di Udine; molte Prefetture pubblicano l’elenco degli istituti autorizzati.
 
-## I costi
+## I numeri del settore
 
-Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/13/2026-06/elenco-istituti-di-investigazione-provincia-udine-aggiornato-al-15-giugno-2026.pdf) (aggiornato al 15 giugno 2026) gli istituti autorizzati con sede nella provincia sono 10, comprese le società di informazioni commerciali.
 
-## Ti mettiamo in contatto
+## Quanto costa
 
-Compila il modulo con i tuoi dati e il tipo di indagine: selezioniamo per te istituti autorizzati adatti al caso, anche ad Udine. Non inserire dati della persona da controllare.
+Di solito 50–90 € l’ora più IVA per agente, 500–1.200 € al giorno, più spese: [le tariffe](/guide/quanto-costa-un-investigatore-privato).
+
+## Cerchi un investigatore ad Udine?
+
+Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.

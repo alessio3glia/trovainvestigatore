@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Foggia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Foggia la rilascia la Prefettura di Foggia.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine a Foggia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/foggia)
 - [Indagini difensive](/indagini/indagini-difensive/foggia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/foggia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/foggia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/foggia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/foggia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/foggia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/foggia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/foggia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/foggia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/foggia)
+- [Stalking](/indagini/investigatore-per-stalking/foggia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/foggia)
 
 ## Le verifiche da fare
 

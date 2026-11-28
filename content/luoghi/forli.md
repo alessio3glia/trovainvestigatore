@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Forlì un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Forlì la rilascia la Prefettura di Forlì-Cesena.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
+
 ## Per tipo di indagine a Forlì
 
 - [Bonifica microspie](/indagini/bonifica-microspie/forli)
 - [Indagini difensive](/indagini/indagini-difensive/forli)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/forli)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/forli)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/forli)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/forli)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/forli)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/forli)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/forli)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/forli)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/forli)
+- [Stalking](/indagini/investigatore-per-stalking/forli)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/forli)
 
 ## Le verifiche da fare
 

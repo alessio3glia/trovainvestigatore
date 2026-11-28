@@ -48,7 +48,7 @@ La licenza è personale e la rilascia il Prefetto: per un istituto con sede a Pa
 
 ## I numeri del settore
 
-In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/61/2026-02/elenco-istituti-investigazione-privata.pdf) (aggiornato al 16 febbraio 2026) gli istituti autorizzati con sede nella provincia sono 15. In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Le tariffe a Palermo
 

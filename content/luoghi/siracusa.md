@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Siracusa un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Siracusa la rilascia la Prefettura di Siracusa.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine a Siracusa
 
 - [Bonifica microspie](/indagini/bonifica-microspie/siracusa)
 - [Indagini difensive](/indagini/indagini-difensive/siracusa)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/siracusa)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/siracusa)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/siracusa)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/siracusa)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/siracusa)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/siracusa)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/siracusa)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/siracusa)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/siracusa)
+- [Stalking](/indagini/investigatore-per-stalking/siracusa)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/siracusa)
 
 ## Le verifiche da fare
 

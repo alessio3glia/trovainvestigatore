@@ -82,7 +82,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               { href: '/guide/come-scegliere-un-investigatore-privato', nome: 'Come scegliere' },
               { href: '/guide/quanto-costa-un-investigatore-privato', nome: 'Quanto costa' },
               { href: '/guide/licenza-investigatore-privato', nome: 'La licenza' },
-              ...(haLuoghi ? [{ href: `/${C.luoghi.base}`, nome: 'Città' }] : []),
+              ...(haLuoghi ? [{ href: `/${C.luoghi.base}`, nome: 'Città' }, { href: '/regioni', nome: 'Regioni' }] : []),
             ]}
           />
         </div>

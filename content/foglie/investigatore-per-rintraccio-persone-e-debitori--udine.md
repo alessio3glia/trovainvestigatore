@@ -46,10 +46,14 @@ Il quadro completo è nella scheda [rintraccio persone](/indagini/investigatore-
 
 La licenza è personale e la rilascia il Prefetto: per un istituto con sede ad Udine è la Prefettura di Udine. Chiedine gli estremi prima di firmare.
 
-## Quanto costa
+## Quanti investigatori ci sono ad Udine
 
-Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/13/2026-06/elenco-istituti-di-investigazione-provincia-udine-aggiornato-al-15-giugno-2026.pdf) (aggiornato al 15 giugno 2026) gli istituti autorizzati con sede nella provincia sono 10, comprese le società di informazioni commerciali.
 
-## Cerchi un investigatore ad Udine?
+## Le tariffe ad Udine
+
+Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
+
+## Come ti aiutiamo
 
 Con il modulo qui sotto ci dici di cosa hai bisogno ad Udine; ti ricontatta un istituto autorizzato con un preventivo. Solo i tuoi dati, mai quelli di altri.

@@ -48,7 +48,7 @@ La licenza è personale e la rilascia il Prefetto: per un istituto con sede a Pa
 
 ## Quanti investigatori ci sono a Parma
 
-In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/66/2024-06/investigazioni.pdf) (pubblicato nel giugno 2024) gli istituti autorizzati con sede nella provincia sono 12. In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Le tariffe a Parma
 

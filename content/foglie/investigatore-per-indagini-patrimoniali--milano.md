@@ -49,7 +49,7 @@ La licenza è personale e la rilascia il Prefetto: per un istituto con sede a Mi
 
 ## Investigatori in Lombardia
 
-Milano è la seconda città italiana per numero di istituti investigativi: 164 secondo l’Osservatorio Federpol 2021-2023. In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/5/2026-11/elenco_istituti_di_investigazioni_e_informazioni-commerciali-milano_al_24-novembre-2026.pdf) (aggiornato al 24 novembre 2026) gli istituti autorizzati con sede nella provincia sono 161, comprese le società di informazioni commerciali. Milano è la seconda città italiana per numero di istituti investigativi: 164 secondo l’Osservatorio Federpol 2021-2023. In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Le tariffe a Milano
 

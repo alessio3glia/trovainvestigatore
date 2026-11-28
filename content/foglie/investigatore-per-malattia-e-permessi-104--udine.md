@@ -45,10 +45,14 @@ Il quadro completo è nella scheda [malattia e permessi 104](/indagini/investiga
 
 La licenza è personale e la rilascia il Prefetto: per un istituto con sede ad Udine è la Prefettura di Udine. Chiedine gli estremi prima di firmare.
 
+## Investigatori in Friuli Venezia Giulia
+
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/13/2026-06/elenco-istituti-di-investigazione-provincia-udine-aggiornato-al-15-giugno-2026.pdf) (aggiornato al 15 giugno 2026) gli istituti autorizzati con sede nella provincia sono 10, comprese le società di informazioni commerciali.
+
 ## Le tariffe ad Udine
 
-Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
+Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
 
 ## Cerchi un investigatore ad Udine?
 
-Compila il modulo con i tuoi dati e il tipo di indagine: selezioniamo per te istituti autorizzati adatti al caso, anche ad Udine. Non inserire dati della persona da controllare.
+Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.

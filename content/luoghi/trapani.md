@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Trapani un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Trapani la rilascia la Prefettura di Trapani.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine a Trapani
 
 - [Bonifica microspie](/indagini/bonifica-microspie/trapani)
 - [Indagini difensive](/indagini/indagini-difensive/trapani)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/trapani)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/trapani)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/trapani)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/trapani)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/trapani)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/trapani)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/trapani)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/trapani)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/trapani)
+- [Stalking](/indagini/investigatore-per-stalking/trapani)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/trapani)
 
 ## Le verifiche da fare
 

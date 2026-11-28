@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Messina un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Messina la rilascia la Prefettura di Messina.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine a Messina
 
 - [Bonifica microspie](/indagini/bonifica-microspie/messina)
 - [Indagini difensive](/indagini/indagini-difensive/messina)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/messina)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/messina)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/messina)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/messina)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/messina)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/messina)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/messina)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/messina)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/messina)
+- [Stalking](/indagini/investigatore-per-stalking/messina)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/messina)
 
 ## Le verifiche da fare
 

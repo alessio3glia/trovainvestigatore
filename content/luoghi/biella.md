@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Biella un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Biella la rilascia la Prefettura di Biella.** Secondo l’Osservatorio Federpol 2021-2023, in provincia di Biella risultava una sola sede operativa: conviene considerare anche istituti delle province vicine.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine a Biella
 
 - [Bonifica microspie](/indagini/bonifica-microspie/biella)
 - [Indagini difensive](/indagini/indagini-difensive/biella)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/biella)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/biella)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/biella)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/biella)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/biella)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/biella)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/biella)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/biella)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/biella)
+- [Stalking](/indagini/investigatore-per-stalking/biella)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/biella)
 
 ## Le verifiche da fare
 

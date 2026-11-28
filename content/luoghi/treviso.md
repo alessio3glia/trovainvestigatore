@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Treviso un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Treviso la rilascia la Prefettura di Treviso.** In Veneto l’Osservatorio Federpol contava 140 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Veneto](/regioni/veneto).
+
 ## Per tipo di indagine a Treviso
 
 - [Bonifica microspie](/indagini/bonifica-microspie/treviso)
 - [Indagini difensive](/indagini/indagini-difensive/treviso)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/treviso)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/treviso)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/treviso)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/treviso)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/treviso)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/treviso)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/treviso)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/treviso)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/treviso)
+- [Stalking](/indagini/investigatore-per-stalking/treviso)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/treviso)
 
 ## Le verifiche da fare
 

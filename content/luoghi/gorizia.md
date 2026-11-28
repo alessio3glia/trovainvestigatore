@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Gorizia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Gorizia la rilascia la Prefettura di Gorizia.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Friuli Venezia Giulia](/regioni/friuli-venezia-giulia).
+
 ## Per tipo di indagine a Gorizia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/gorizia)
 - [Indagini difensive](/indagini/indagini-difensive/gorizia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/gorizia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/gorizia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/gorizia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/gorizia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/gorizia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/gorizia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/gorizia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/gorizia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/gorizia)
+- [Stalking](/indagini/investigatore-per-stalking/gorizia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/gorizia)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Catanzaro un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Catanzaro la rilascia la Prefettura di Catanzaro.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Calabria](/regioni/calabria).
+
 ## Per tipo di indagine a Catanzaro
 
 - [Bonifica microspie](/indagini/bonifica-microspie/catanzaro)
 - [Indagini difensive](/indagini/indagini-difensive/catanzaro)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/catanzaro)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/catanzaro)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/catanzaro)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/catanzaro)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/catanzaro)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/catanzaro)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/catanzaro)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/catanzaro)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/catanzaro)
+- [Stalking](/indagini/investigatore-per-stalking/catanzaro)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/catanzaro)
 
 ## Come scegliere
 

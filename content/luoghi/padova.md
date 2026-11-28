@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato a Padova
 
-**Per lavorare a Padova un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Padova la rilascia la Prefettura di Padova.** In Veneto l’Osservatorio Federpol contava 140 titolari di licenza investigativa nel triennio 2021-2023.
+**Per lavorare a Padova un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Padova la rilascia la Prefettura di Padova.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/75/2024-09/elenco-istituti-investigazione-privati.pdf) (aggiornato al 16 settembre 2024) gli istituti autorizzati con sede nella provincia sono 39. In Veneto l’Osservatorio Federpol contava 140 titolari di licenza investigativa nel triennio 2021-2023.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Veneto](/regioni/veneto).
 
 ## Per tipo di indagine a Padova
 
 - [Bonifica microspie](/indagini/bonifica-microspie/padova)
 - [Indagini difensive](/indagini/indagini-difensive/padova)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/padova)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/padova)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/padova)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/padova)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/padova)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/padova)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/padova)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/padova)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/padova)
+- [Stalking](/indagini/investigatore-per-stalking/padova)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/padova)
 
 ## Come scegliere
 

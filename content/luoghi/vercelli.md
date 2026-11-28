@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Vercelli un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Vercelli la rilascia la Prefettura di Vercelli.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine a Vercelli
 
 - [Bonifica microspie](/indagini/bonifica-microspie/vercelli)
 - [Indagini difensive](/indagini/indagini-difensive/vercelli)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/vercelli)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/vercelli)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/vercelli)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/vercelli)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/vercelli)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/vercelli)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/vercelli)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/vercelli)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/vercelli)
+- [Stalking](/indagini/investigatore-per-stalking/vercelli)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/vercelli)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Viterbo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Viterbo la rilascia la Prefettura di Viterbo.** In Lazio l’Osservatorio Federpol contava 283 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lazio](/regioni/lazio).
+
 ## Per tipo di indagine a Viterbo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/viterbo)
 - [Indagini difensive](/indagini/indagini-difensive/viterbo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/viterbo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/viterbo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/viterbo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/viterbo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/viterbo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/viterbo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/viterbo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/viterbo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/viterbo)
+- [Stalking](/indagini/investigatore-per-stalking/viterbo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/viterbo)
 
 ## Scegliere un investigatore a Viterbo
 

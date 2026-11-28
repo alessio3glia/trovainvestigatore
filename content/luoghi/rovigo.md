@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Rovigo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Rovigo la rilascia la Prefettura di Rovigo.** In Veneto l’Osservatorio Federpol contava 140 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Veneto](/regioni/veneto).
+
 ## Per tipo di indagine a Rovigo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/rovigo)
 - [Indagini difensive](/indagini/indagini-difensive/rovigo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/rovigo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/rovigo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/rovigo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/rovigo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/rovigo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/rovigo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/rovigo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/rovigo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/rovigo)
+- [Stalking](/indagini/investigatore-per-stalking/rovigo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/rovigo)
 
 ## Le verifiche da fare
 

@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato a Pavia
 
-**Per lavorare a Pavia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Pavia la rilascia la Prefettura di Pavia.** In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
+**Per lavorare a Pavia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Pavia la rilascia la Prefettura di Pavia.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/60/2026-04/elenco-istituti-investigazione-pavia.pdf) (pubblicato nell’aprile 2026) gli istituti autorizzati con sede nella provincia sono 8. In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lombardia](/regioni/lombardia).
 
 ## Per tipo di indagine a Pavia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/pavia)
 - [Indagini difensive](/indagini/indagini-difensive/pavia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/pavia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/pavia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/pavia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/pavia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/pavia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/pavia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/pavia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/pavia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/pavia)
+- [Stalking](/indagini/investigatore-per-stalking/pavia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/pavia)
 
 ## Come scegliere
 

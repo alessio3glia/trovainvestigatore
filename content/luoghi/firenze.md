@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato a Firenze
 
-**Per lavorare a Firenze un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Firenze la rilascia la Prefettura di Firenze.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
+**Per lavorare a Firenze un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Firenze la rilascia la Prefettura di Firenze.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/0/2026-01/elenco-istituti-investigazioni-al-12.1.2026.pdf) (aggiornato al 12 gennaio 2026) gli istituti autorizzati con sede nella provincia sono 28. In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
 
 ## Per tipo di indagine a Firenze
 
 - [Bonifica microspie](/indagini/bonifica-microspie/firenze)
 - [Indagini difensive](/indagini/indagini-difensive/firenze)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/firenze)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/firenze)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/firenze)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/firenze)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/firenze)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/firenze)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/firenze)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/firenze)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/firenze)
+- [Stalking](/indagini/investigatore-per-stalking/firenze)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/firenze)
 
 ## Come scegliere
 

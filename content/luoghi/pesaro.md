@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Pesaro un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Pesaro la rilascia la Prefettura di Pesaro e Urbino.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Marche](/regioni/marche).
+
 ## Per tipo di indagine a Pesaro
 
 - [Bonifica microspie](/indagini/bonifica-microspie/pesaro)
 - [Indagini difensive](/indagini/indagini-difensive/pesaro)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/pesaro)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/pesaro)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/pesaro)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/pesaro)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/pesaro)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/pesaro)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/pesaro)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/pesaro)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/pesaro)
+- [Stalking](/indagini/investigatore-per-stalking/pesaro)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/pesaro)
 
 ## Come scegliere
 

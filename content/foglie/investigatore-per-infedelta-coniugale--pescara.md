@@ -46,10 +46,14 @@ Il quadro completo è nella scheda [infedeltà coniugale](/indagini/investigator
 
 Un istituto serio indica subito gli estremi della licenza. Per le sedi di Pescara è competente la Prefettura di Pescara; molte Prefetture pubblicano l’elenco degli istituti autorizzati.
 
-## Le tariffe a Pescara
+## Investigatori in Abruzzo
+
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/63/2025-10/elenco-istituti-investigazione.pdf) (pubblicato nell’ottobre 2025) gli istituti autorizzati con sede nella provincia sono 18, comprese le società di informazioni commerciali.
+
+## I costi
 
 Di solito 50–90 € l’ora più IVA per agente, 500–1.200 € al giorno, più spese: [le tariffe](/guide/quanto-costa-un-investigatore-privato).
 
 ## Ti mettiamo in contatto
 
-Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.
+Con il modulo qui sotto ci dici di cosa hai bisogno a Pescara; ti ricontatta un istituto autorizzato con un preventivo. Solo i tuoi dati, mai quelli di altri.

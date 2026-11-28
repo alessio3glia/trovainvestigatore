@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Vibo Valentia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Vibo Valentia la rilascia la Prefettura di Vibo Valentia.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Calabria](/regioni/calabria).
+
 ## Per tipo di indagine a Vibo Valentia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/vibo-valentia)
 - [Indagini difensive](/indagini/indagini-difensive/vibo-valentia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/vibo-valentia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/vibo-valentia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/vibo-valentia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/vibo-valentia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/vibo-valentia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/vibo-valentia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/vibo-valentia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/vibo-valentia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/vibo-valentia)
+- [Stalking](/indagini/investigatore-per-stalking/vibo-valentia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/vibo-valentia)
 
 ## Le verifiche da fare
 

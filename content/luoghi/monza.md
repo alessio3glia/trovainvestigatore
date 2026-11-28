@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Monza un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Monza la rilascia la Prefettura di Monza e della Brianza.** In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lombardia](/regioni/lombardia).
+
 ## Per tipo di indagine a Monza
 
 - [Bonifica microspie](/indagini/bonifica-microspie/monza)
 - [Indagini difensive](/indagini/indagini-difensive/monza)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/monza)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/monza)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/monza)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/monza)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/monza)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/monza)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/monza)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/monza)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/monza)
+- [Stalking](/indagini/investigatore-per-stalking/monza)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/monza)
 
 ## Le verifiche da fare
 

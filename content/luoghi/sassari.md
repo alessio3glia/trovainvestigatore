@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Sassari un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Sassari la rilascia la Prefettura di Sassari.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sardegna](/regioni/sardegna).
+
 ## Per tipo di indagine a Sassari
 
 - [Bonifica microspie](/indagini/bonifica-microspie/sassari)
 - [Indagini difensive](/indagini/indagini-difensive/sassari)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/sassari)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/sassari)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/sassari)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/sassari)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/sassari)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/sassari)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/sassari)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/sassari)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/sassari)
+- [Stalking](/indagini/investigatore-per-stalking/sassari)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/sassari)
 
 ## Le verifiche da fare
 

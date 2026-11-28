@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Trani un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Trani la rilascia la Prefettura di Barletta-Andria-Trani.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine a Trani
 
 - [Bonifica microspie](/indagini/bonifica-microspie/trani)
 - [Indagini difensive](/indagini/indagini-difensive/trani)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/trani)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/trani)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/trani)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/trani)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/trani)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/trani)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/trani)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/trani)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/trani)
+- [Stalking](/indagini/investigatore-per-stalking/trani)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/trani)
 
 ## Come scegliere
 

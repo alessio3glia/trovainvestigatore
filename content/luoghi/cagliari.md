@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Cagliari un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Cagliari la rilascia la Prefettura di Cagliari.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sardegna](/regioni/sardegna).
+
 ## Per tipo di indagine a Cagliari
 
 - [Bonifica microspie](/indagini/bonifica-microspie/cagliari)
 - [Indagini difensive](/indagini/indagini-difensive/cagliari)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/cagliari)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/cagliari)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/cagliari)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/cagliari)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/cagliari)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/cagliari)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/cagliari)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/cagliari)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/cagliari)
+- [Stalking](/indagini/investigatore-per-stalking/cagliari)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/cagliari)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Latina un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Latina la rilascia la Prefettura di Latina.** In Lazio l’Osservatorio Federpol contava 283 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lazio](/regioni/lazio).
+
 ## Per tipo di indagine a Latina
 
 - [Bonifica microspie](/indagini/bonifica-microspie/latina)
 - [Indagini difensive](/indagini/indagini-difensive/latina)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/latina)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/latina)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/latina)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/latina)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/latina)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/latina)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/latina)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/latina)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/latina)
+- [Stalking](/indagini/investigatore-per-stalking/latina)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/latina)
 
 ## Le verifiche da fare
 

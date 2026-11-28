@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Ragusa un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Ragusa la rilascia la Prefettura di Ragusa.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine a Ragusa
 
 - [Bonifica microspie](/indagini/bonifica-microspie/ragusa)
 - [Indagini difensive](/indagini/indagini-difensive/ragusa)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/ragusa)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/ragusa)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/ragusa)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/ragusa)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/ragusa)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/ragusa)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/ragusa)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/ragusa)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/ragusa)
+- [Stalking](/indagini/investigatore-per-stalking/ragusa)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/ragusa)
 
 ## Come scegliere
 

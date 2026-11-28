@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Agrigento un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Agrigento la rilascia la Prefettura di Agrigento.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine ad Agrigento
 
 - [Bonifica microspie](/indagini/bonifica-microspie/agrigento)
 - [Indagini difensive](/indagini/indagini-difensive/agrigento)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/agrigento)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/agrigento)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/agrigento)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/agrigento)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/agrigento)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/agrigento)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/agrigento)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/agrigento)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/agrigento)
+- [Stalking](/indagini/investigatore-per-stalking/agrigento)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/agrigento)
 
 ## Scegliere un investigatore ad Agrigento
 

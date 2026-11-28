@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Isernia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Isernia la rilascia la Prefettura di Isernia.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Molise](/regioni/molise).
+
 ## Per tipo di indagine ad Isernia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/isernia)
 - [Indagini difensive](/indagini/indagini-difensive/isernia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/isernia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/isernia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/isernia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/isernia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/isernia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/isernia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/isernia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/isernia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/isernia)
+- [Stalking](/indagini/investigatore-per-stalking/isernia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/isernia)
 
 ## Scegliere un investigatore ad Isernia
 

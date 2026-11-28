@@ -46,10 +46,14 @@ Il quadro completo è nella scheda [affidamento figli](/indagini/investigatore-p
 
 La licenza è personale e la rilascia il Prefetto: per un istituto con sede ad Ancona è la Prefettura di Ancona. Chiedine gli estremi prima di firmare.
 
+## Quanti investigatori ci sono ad Ancona
+
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/2025-01/elenco-istituti-investigazioni-privata-autorizzati-23.01.2025_0.pdf) (aggiornato al 23 gennaio 2025) gli istituti autorizzati con sede nella provincia sono 5.
+
 ## Quanto costa
 
-Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
+Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
 
-## Come ti aiutiamo
+## Ti mettiamo in contatto
 
 Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.

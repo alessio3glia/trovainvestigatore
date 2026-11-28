@@ -47,9 +47,13 @@ Il quadro completo è nella scheda [bonifica microspie](/indagini/bonifica-micro
 
 La licenza è personale e la rilascia il Prefetto: per un istituto con sede ad Ancona è la Prefettura di Ancona. Chiedine gli estremi prima di firmare.
 
-## Le tariffe ad Ancona
+## Investigatori in Marche
 
-Di solito 50–90 € l’ora più IVA per agente, 500–1.200 € al giorno, più spese: [le tariffe](/guide/quanto-costa-un-investigatore-privato).
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/2025-01/elenco-istituti-investigazioni-privata-autorizzati-23.01.2025_0.pdf) (aggiornato al 23 gennaio 2025) gli istituti autorizzati con sede nella provincia sono 5.
+
+## I costi
+
+Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
 
 ## Come ti aiutiamo
 

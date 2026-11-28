@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Piacenza un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Piacenza la rilascia la Prefettura di Piacenza.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
+
 ## Per tipo di indagine a Piacenza
 
 - [Bonifica microspie](/indagini/bonifica-microspie/piacenza)
 - [Indagini difensive](/indagini/indagini-difensive/piacenza)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/piacenza)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/piacenza)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/piacenza)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/piacenza)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/piacenza)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/piacenza)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/piacenza)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/piacenza)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/piacenza)
+- [Stalking](/indagini/investigatore-per-stalking/piacenza)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/piacenza)
 
 ## Come scegliere
 

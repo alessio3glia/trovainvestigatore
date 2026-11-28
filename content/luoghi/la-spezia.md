@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare alla Spezia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede della Spezia la rilascia la Prefettura della Spezia.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Liguria](/regioni/liguria).
+
 ## Per tipo di indagine alla Spezia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/la-spezia)
 - [Indagini difensive](/indagini/indagini-difensive/la-spezia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/la-spezia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/la-spezia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/la-spezia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/la-spezia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/la-spezia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/la-spezia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/la-spezia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/la-spezia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/la-spezia)
+- [Stalking](/indagini/investigatore-per-stalking/la-spezia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/la-spezia)
 
 ## Le verifiche da fare
 

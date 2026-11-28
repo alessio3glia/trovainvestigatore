@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Oristano un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Oristano la rilascia la Prefettura di Oristano.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sardegna](/regioni/sardegna).
+
 ## Per tipo di indagine ad Oristano
 
 - [Bonifica microspie](/indagini/bonifica-microspie/oristano)
 - [Indagini difensive](/indagini/indagini-difensive/oristano)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/oristano)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/oristano)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/oristano)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/oristano)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/oristano)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/oristano)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/oristano)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/oristano)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/oristano)
+- [Stalking](/indagini/investigatore-per-stalking/oristano)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/oristano)
 
 ## Le verifiche da fare
 

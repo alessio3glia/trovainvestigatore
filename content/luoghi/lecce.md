@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Lecce un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Lecce la rilascia la Prefettura di Lecce.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine a Lecce
 
 - [Bonifica microspie](/indagini/bonifica-microspie/lecce)
 - [Indagini difensive](/indagini/indagini-difensive/lecce)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/lecce)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/lecce)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/lecce)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/lecce)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/lecce)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/lecce)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/lecce)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/lecce)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/lecce)
+- [Stalking](/indagini/investigatore-per-stalking/lecce)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/lecce)
 
 ## Come scegliere
 

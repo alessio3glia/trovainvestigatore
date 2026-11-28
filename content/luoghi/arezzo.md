@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Arezzo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Arezzo la rilascia la Prefettura di Arezzo.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
+
 ## Per tipo di indagine ad Arezzo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/arezzo)
 - [Indagini difensive](/indagini/indagini-difensive/arezzo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/arezzo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/arezzo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/arezzo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/arezzo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/arezzo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/arezzo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/arezzo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/arezzo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/arezzo)
+- [Stalking](/indagini/investigatore-per-stalking/arezzo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/arezzo)
 
 ## Scegliere un investigatore ad Arezzo
 

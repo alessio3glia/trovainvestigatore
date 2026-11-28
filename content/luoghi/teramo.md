@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Teramo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Teramo la rilascia la Prefettura di Teramo.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Abruzzo](/regioni/abruzzo).
+
 ## Per tipo di indagine a Teramo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/teramo)
 - [Indagini difensive](/indagini/indagini-difensive/teramo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/teramo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/teramo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/teramo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/teramo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/teramo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/teramo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/teramo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/teramo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/teramo)
+- [Stalking](/indagini/investigatore-per-stalking/teramo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/teramo)
 
 ## Scegliere un investigatore a Teramo
 

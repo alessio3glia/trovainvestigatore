@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Bari un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Bari la rilascia la Prefettura di Bari.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine a Bari
 
 - [Bonifica microspie](/indagini/bonifica-microspie/bari)
 - [Indagini difensive](/indagini/indagini-difensive/bari)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/bari)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/bari)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/bari)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/bari)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/bari)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/bari)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/bari)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/bari)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/bari)
+- [Stalking](/indagini/investigatore-per-stalking/bari)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/bari)
 
 ## Come scegliere
 

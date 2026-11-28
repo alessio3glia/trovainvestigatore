@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Ravenna un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Ravenna la rilascia la Prefettura di Ravenna.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
+
 ## Per tipo di indagine a Ravenna
 
 - [Bonifica microspie](/indagini/bonifica-microspie/ravenna)
 - [Indagini difensive](/indagini/indagini-difensive/ravenna)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/ravenna)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/ravenna)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/ravenna)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/ravenna)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/ravenna)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/ravenna)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/ravenna)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/ravenna)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/ravenna)
+- [Stalking](/indagini/investigatore-per-stalking/ravenna)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/ravenna)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Reggio Emilia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Reggio Emilia la rilascia la Prefettura di Reggio Emilia.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
+
 ## Per tipo di indagine a Reggio Emilia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/reggio-emilia)
 - [Indagini difensive](/indagini/indagini-difensive/reggio-emilia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/reggio-emilia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/reggio-emilia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/reggio-emilia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/reggio-emilia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/reggio-emilia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/reggio-emilia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/reggio-emilia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/reggio-emilia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/reggio-emilia)
+- [Stalking](/indagini/investigatore-per-stalking/reggio-emilia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/reggio-emilia)
 
 ## Scegliere un investigatore a Reggio Emilia
 

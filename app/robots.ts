@@ -15,6 +15,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: chiuso,
       },
     ],
-    sitemap: [`${URL_SITO}/sitemap.xml`, ...['indagini', 'foglie', 'citta', 'guide'].map((r) => `${URL_SITO}/sitemaps/${r}.xml`)],
+    sitemap: [`${URL_SITO}/sitemap.xml`, ...['indagini', 'foglie', 'citta', 'regioni', 'guide'].map((r) => `${URL_SITO}/sitemaps/${r}.xml`)],
   }
 }

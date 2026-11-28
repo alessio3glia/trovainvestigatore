@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Rieti un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Rieti la rilascia la Prefettura di Rieti.** In Lazio l’Osservatorio Federpol contava 283 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lazio](/regioni/lazio).
+
 ## Per tipo di indagine a Rieti
 
 - [Bonifica microspie](/indagini/bonifica-microspie/rieti)
 - [Indagini difensive](/indagini/indagini-difensive/rieti)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/rieti)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/rieti)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/rieti)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/rieti)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/rieti)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/rieti)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/rieti)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/rieti)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/rieti)
+- [Stalking](/indagini/investigatore-per-stalking/rieti)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/rieti)
 
 ## Scegliere un investigatore a Rieti
 

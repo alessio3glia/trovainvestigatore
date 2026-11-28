@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Ferrara un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Ferrara la rilascia la Prefettura di Ferrara.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
+
 ## Per tipo di indagine a Ferrara
 
 - [Bonifica microspie](/indagini/bonifica-microspie/ferrara)
 - [Indagini difensive](/indagini/indagini-difensive/ferrara)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/ferrara)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/ferrara)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/ferrara)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/ferrara)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/ferrara)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/ferrara)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/ferrara)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/ferrara)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/ferrara)
+- [Stalking](/indagini/investigatore-per-stalking/ferrara)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/ferrara)
 
 ## Le verifiche da fare
 

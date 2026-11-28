@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Grosseto un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Grosseto la rilascia la Prefettura di Grosseto.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
+
 ## Per tipo di indagine a Grosseto
 
 - [Bonifica microspie](/indagini/bonifica-microspie/grosseto)
 - [Indagini difensive](/indagini/indagini-difensive/grosseto)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/grosseto)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/grosseto)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/grosseto)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/grosseto)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/grosseto)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/grosseto)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/grosseto)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/grosseto)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/grosseto)
+- [Stalking](/indagini/investigatore-per-stalking/grosseto)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/grosseto)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Fermo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Fermo la rilascia la Prefettura di Fermo.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Marche](/regioni/marche).
+
 ## Per tipo di indagine a Fermo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/fermo)
 - [Indagini difensive](/indagini/indagini-difensive/fermo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/fermo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/fermo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/fermo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/fermo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/fermo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/fermo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/fermo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/fermo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/fermo)
+- [Stalking](/indagini/investigatore-per-stalking/fermo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/fermo)
 
 ## Le verifiche da fare
 

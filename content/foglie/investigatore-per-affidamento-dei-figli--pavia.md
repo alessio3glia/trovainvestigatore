@@ -48,7 +48,7 @@ La licenza è personale e la rilascia il Prefetto: per un istituto con sede a Pa
 
 ## I numeri del settore
 
-In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/60/2026-04/elenco-istituti-investigazione-pavia.pdf) (pubblicato nell’aprile 2026) gli istituti autorizzati con sede nella provincia sono 8. In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Quanto costa
 

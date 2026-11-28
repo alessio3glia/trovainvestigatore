@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato a Pescara
 
-**Per lavorare a Pescara un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Pescara la rilascia la Prefettura di Pescara.**
+**Per lavorare a Pescara un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Pescara la rilascia la Prefettura di Pescara.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/63/2025-10/elenco-istituti-investigazione.pdf) (pubblicato nell’ottobre 2025) gli istituti autorizzati con sede nella provincia sono 18, comprese le società di informazioni commerciali.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Abruzzo](/regioni/abruzzo).
 
 ## Per tipo di indagine a Pescara
 
 - [Bonifica microspie](/indagini/bonifica-microspie/pescara)
 - [Indagini difensive](/indagini/indagini-difensive/pescara)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/pescara)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/pescara)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/pescara)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/pescara)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/pescara)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/pescara)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/pescara)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/pescara)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/pescara)
+- [Stalking](/indagini/investigatore-per-stalking/pescara)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/pescara)
 
 ## Le verifiche da fare
 

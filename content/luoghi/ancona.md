@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato ad Ancona
 
-**Per lavorare ad Ancona un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Ancona la rilascia la Prefettura di Ancona.**
+**Per lavorare ad Ancona un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Ancona la rilascia la Prefettura di Ancona.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/2025-01/elenco-istituti-investigazioni-privata-autorizzati-23.01.2025_0.pdf) (aggiornato al 23 gennaio 2025) gli istituti autorizzati con sede nella provincia sono 5.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Marche](/regioni/marche).
 
 ## Per tipo di indagine ad Ancona
 
 - [Bonifica microspie](/indagini/bonifica-microspie/ancona)
 - [Indagini difensive](/indagini/indagini-difensive/ancona)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/ancona)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/ancona)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/ancona)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/ancona)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/ancona)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/ancona)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/ancona)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/ancona)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/ancona)
+- [Stalking](/indagini/investigatore-per-stalking/ancona)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/ancona)
 
 ## Come scegliere
 

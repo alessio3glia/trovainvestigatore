@@ -52,7 +52,7 @@ Chiedi all’istituto numero e data della licenza e verifica che sia stata rilas
 
 ## Quanti investigatori ci sono a Pavia
 
-In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/60/2026-04/elenco-istituti-investigazione-pavia.pdf) (pubblicato nell’aprile 2026) gli istituti autorizzati con sede nella provincia sono 8. In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Le tariffe a Pavia
 

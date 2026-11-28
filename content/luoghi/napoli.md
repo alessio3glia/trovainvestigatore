@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Napoli un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Napoli la rilascia la Prefettura di Napoli.** In Campania l’Osservatorio Federpol contava 156 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Campania](/regioni/campania).
+
 ## Per tipo di indagine a Napoli
 
 - [Bonifica microspie](/indagini/bonifica-microspie/napoli)
 - [Indagini difensive](/indagini/indagini-difensive/napoli)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/napoli)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/napoli)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/napoli)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/napoli)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/napoli)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/napoli)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/napoli)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/napoli)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/napoli)
+- [Stalking](/indagini/investigatore-per-stalking/napoli)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/napoli)
 
 ## Le verifiche da fare
 

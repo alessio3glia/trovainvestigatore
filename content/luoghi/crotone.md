@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Crotone un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Crotone la rilascia la Prefettura di Crotone.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Calabria](/regioni/calabria).
+
 ## Per tipo di indagine a Crotone
 
 - [Bonifica microspie](/indagini/bonifica-microspie/crotone)
 - [Indagini difensive](/indagini/indagini-difensive/crotone)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/crotone)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/crotone)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/crotone)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/crotone)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/crotone)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/crotone)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/crotone)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/crotone)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/crotone)
+- [Stalking](/indagini/investigatore-per-stalking/crotone)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/crotone)
 
 ## Le verifiche da fare
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Avellino un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Avellino la rilascia la Prefettura di Avellino.** In Campania l’Osservatorio Federpol contava 156 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Campania](/regioni/campania).
+
 ## Per tipo di indagine ad Avellino
 
 - [Bonifica microspie](/indagini/bonifica-microspie/avellino)
 - [Indagini difensive](/indagini/indagini-difensive/avellino)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/avellino)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/avellino)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/avellino)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/avellino)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/avellino)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/avellino)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/avellino)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/avellino)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/avellino)
+- [Stalking](/indagini/investigatore-per-stalking/avellino)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/avellino)
 
 ## Scegliere un investigatore ad Avellino
 

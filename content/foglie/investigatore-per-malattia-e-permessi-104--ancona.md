@@ -45,10 +45,14 @@ Il quadro completo è nella scheda [malattia e permessi 104](/indagini/investiga
 
 Un istituto serio indica subito gli estremi della licenza. Per le sedi di Ancona è competente la Prefettura di Ancona; molte Prefetture pubblicano l’elenco degli istituti autorizzati.
 
+## Quanti investigatori ci sono ad Ancona
+
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/2025-01/elenco-istituti-investigazioni-privata-autorizzati-23.01.2025_0.pdf) (aggiornato al 23 gennaio 2025) gli istituti autorizzati con sede nella provincia sono 5.
+
 ## Quanto costa
 
 Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
 
-## Cerchi un investigatore ad Ancona?
+## Come ti aiutiamo
 
-Con il modulo qui sotto ci dici di cosa hai bisogno ad Ancona; ti ricontatta un istituto autorizzato con un preventivo. Solo i tuoi dati, mai quelli di altri.
+Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.

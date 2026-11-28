@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Caserta un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Caserta la rilascia la Prefettura di Caserta.** In Campania l’Osservatorio Federpol contava 156 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Campania](/regioni/campania).
+
 ## Per tipo di indagine a Caserta
 
 - [Bonifica microspie](/indagini/bonifica-microspie/caserta)
 - [Indagini difensive](/indagini/indagini-difensive/caserta)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/caserta)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/caserta)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/caserta)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/caserta)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/caserta)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/caserta)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/caserta)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/caserta)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/caserta)
+- [Stalking](/indagini/investigatore-per-stalking/caserta)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/caserta)
 
 ## Scegliere un investigatore a Caserta
 

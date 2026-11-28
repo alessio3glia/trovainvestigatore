@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Perugia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Perugia la rilascia la Prefettura di Perugia.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Umbria](/regioni/umbria).
+
 ## Per tipo di indagine a Perugia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/perugia)
 - [Indagini difensive](/indagini/indagini-difensive/perugia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/perugia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/perugia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/perugia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/perugia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/perugia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/perugia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/perugia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/perugia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/perugia)
+- [Stalking](/indagini/investigatore-per-stalking/perugia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/perugia)
 
 ## Le verifiche da fare
 

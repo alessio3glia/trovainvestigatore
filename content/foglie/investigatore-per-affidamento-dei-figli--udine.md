@@ -46,10 +46,14 @@ Il quadro completo è nella scheda [affidamento figli](/indagini/investigatore-p
 
 Un istituto serio indica subito gli estremi della licenza. Per le sedi di Udine è competente la Prefettura di Udine; molte Prefetture pubblicano l’elenco degli istituti autorizzati.
 
-## Le tariffe ad Udine
+## Investigatori in Friuli Venezia Giulia
 
-Di solito 50–90 € l’ora più IVA per agente, 500–1.200 € al giorno, più spese: [le tariffe](/guide/quanto-costa-un-investigatore-privato).
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/13/2026-06/elenco-istituti-di-investigazione-provincia-udine-aggiornato-al-15-giugno-2026.pdf) (aggiornato al 15 giugno 2026) gli istituti autorizzati con sede nella provincia sono 10, comprese le società di informazioni commerciali.
 
-## Cerchi un investigatore ad Udine?
+## I costi
+
+Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
+
+## Come ti aiutiamo
 
 Con il modulo qui sotto ci dici di cosa hai bisogno ad Udine; ti ricontatta un istituto autorizzato con un preventivo. Solo i tuoi dati, mai quelli di altri.

@@ -47,10 +47,14 @@ Il quadro completo è nella scheda [indagini patrimoniali](/indagini/investigato
 
 Chiedi all’istituto numero e data della licenza e verifica che sia stata rilasciata da la Prefettura di Ancona o da un’altra Prefettura, e che copra le indagini per indagini patrimoniali.
 
-## Quanto costa
+## Quanti investigatori ci sono ad Ancona
+
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/2025-01/elenco-istituti-investigazioni-privata-autorizzati-23.01.2025_0.pdf) (aggiornato al 23 gennaio 2025) gli istituti autorizzati con sede nella provincia sono 5.
+
+## Le tariffe ad Ancona
 
 Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
 
-## Come ti aiutiamo
+## Cerchi un investigatore ad Ancona?
 
-Compila il modulo con i tuoi dati e il tipo di indagine: selezioniamo per te istituti autorizzati adatti al caso, anche ad Ancona. Non inserire dati della persona da controllare.
+Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.

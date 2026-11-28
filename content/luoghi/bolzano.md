@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Bolzano un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Bolzano la rilascia il Commissariato del Governo per la Provincia di Bolzano.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Trentino-Alto Adige](/regioni/trentino-alto-adige).
+
 ## Per tipo di indagine a Bolzano
 
 - [Bonifica microspie](/indagini/bonifica-microspie/bolzano)
 - [Indagini difensive](/indagini/indagini-difensive/bolzano)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/bolzano)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/bolzano)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/bolzano)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/bolzano)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/bolzano)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/bolzano)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/bolzano)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/bolzano)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/bolzano)
+- [Stalking](/indagini/investigatore-per-stalking/bolzano)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/bolzano)
 
 ## Scegliere un investigatore a Bolzano
 

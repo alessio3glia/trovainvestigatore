@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Carbonia un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Carbonia la rilascia la Prefettura competente per il territorio.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sardegna](/regioni/sardegna).
+
 ## Per tipo di indagine a Carbonia
 
 - [Bonifica microspie](/indagini/bonifica-microspie/carbonia)
 - [Indagini difensive](/indagini/indagini-difensive/carbonia)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/carbonia)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/carbonia)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/carbonia)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/carbonia)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/carbonia)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/carbonia)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/carbonia)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/carbonia)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/carbonia)
+- [Stalking](/indagini/investigatore-per-stalking/carbonia)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/carbonia)
 
 ## Scegliere un investigatore a Carbonia
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Cuneo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Cuneo la rilascia la Prefettura di Cuneo.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine a Cuneo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/cuneo)
 - [Indagini difensive](/indagini/indagini-difensive/cuneo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/cuneo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/cuneo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/cuneo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/cuneo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/cuneo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/cuneo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/cuneo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/cuneo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/cuneo)
+- [Stalking](/indagini/investigatore-per-stalking/cuneo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/cuneo)
 
 ## Come scegliere
 

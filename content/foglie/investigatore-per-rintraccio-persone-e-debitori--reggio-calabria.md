@@ -46,10 +46,14 @@ Il quadro completo è nella scheda [rintraccio persone](/indagini/investigatore-
 
 La licenza è personale e la rilascia il Prefetto: per un istituto con sede a Reggio Calabria è la Prefettura di Reggio Calabria. Chiedine gli estremi prima di firmare.
 
-## Quanto costa
+## Quanti investigatori ci sono a Reggio Calabria
 
-Di solito 50–90 € l’ora più IVA per agente, 500–1.200 € al giorno, più spese: [le tariffe](/guide/quanto-costa-un-investigatore-privato).
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/81/2025-10/elenco-istituti-di-investigazione-privata-e-o-informazioni-commerciali.pdf) (pubblicato nell’ottobre 2025) gli istituti autorizzati con sede nella provincia sono 7, comprese le società di informazioni commerciali.
+
+## I costi
+
+Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
 
 ## Cerchi un investigatore a Reggio Calabria?
 
-Compila il modulo con i tuoi dati e il tipo di indagine: selezioniamo per te istituti autorizzati adatti al caso, anche a Reggio Calabria. Non inserire dati della persona da controllare.
+Con il modulo qui sotto ci dici di cosa hai bisogno a Reggio Calabria; ti ricontatta un istituto autorizzato con un preventivo. Solo i tuoi dati, mai quelli di altri.

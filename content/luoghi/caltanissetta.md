@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Caltanissetta un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Caltanissetta la rilascia la Prefettura di Caltanissetta.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine a Caltanissetta
 
 - [Bonifica microspie](/indagini/bonifica-microspie/caltanissetta)
 - [Indagini difensive](/indagini/indagini-difensive/caltanissetta)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/caltanissetta)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/caltanissetta)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/caltanissetta)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/caltanissetta)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/caltanissetta)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/caltanissetta)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/caltanissetta)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/caltanissetta)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/caltanissetta)
+- [Stalking](/indagini/investigatore-per-stalking/caltanissetta)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/caltanissetta)
 
 ## Le verifiche da fare
 

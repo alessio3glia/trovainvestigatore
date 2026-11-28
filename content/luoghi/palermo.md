@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato a Palermo
 
-**Per lavorare a Palermo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Palermo la rilascia la Prefettura di Palermo.** In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
+**Per lavorare a Palermo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Palermo la rilascia la Prefettura di Palermo.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/61/2026-02/elenco-istituti-investigazione-privata.pdf) (aggiornato al 16 febbraio 2026) gli istituti autorizzati con sede nella provincia sono 15. In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
 
 ## Per tipo di indagine a Palermo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/palermo)
 - [Indagini difensive](/indagini/indagini-difensive/palermo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/palermo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/palermo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/palermo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/palermo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/palermo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/palermo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/palermo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/palermo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/palermo)
+- [Stalking](/indagini/investigatore-per-stalking/palermo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/palermo)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Campobasso un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Campobasso la rilascia la Prefettura di Campobasso.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Molise](/regioni/molise).
+
 ## Per tipo di indagine a Campobasso
 
 - [Bonifica microspie](/indagini/bonifica-microspie/campobasso)
 - [Indagini difensive](/indagini/indagini-difensive/campobasso)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/campobasso)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/campobasso)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/campobasso)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/campobasso)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/campobasso)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/campobasso)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/campobasso)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/campobasso)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/campobasso)
+- [Stalking](/indagini/investigatore-per-stalking/campobasso)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/campobasso)
 
 ## Come scegliere
 

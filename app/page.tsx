@@ -149,6 +149,9 @@ export default function Home() {
             <Link href={`/${C.luoghi.base}`} className="chip-tutte">
               Tutte le {citta.length} città
             </Link>
+            <Link href="/regioni" className="chip-tutte">
+              Le 20 regioni
+            </Link>
           </div>
         </div>
       </section>

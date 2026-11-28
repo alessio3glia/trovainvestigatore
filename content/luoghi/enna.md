@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Enna un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Enna la rilascia la Prefettura di Enna.** Secondo l’Osservatorio Federpol 2021-2023, a Enna risultava una sola sede operativa: conviene considerare anche istituti delle province vicine. In Sicilia l’Osservatorio Federpol contava 100 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sicilia](/regioni/sicilia).
+
 ## Per tipo di indagine ad Enna
 
 - [Bonifica microspie](/indagini/bonifica-microspie/enna)
 - [Indagini difensive](/indagini/indagini-difensive/enna)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/enna)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/enna)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/enna)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/enna)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/enna)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/enna)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/enna)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/enna)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/enna)
+- [Stalking](/indagini/investigatore-per-stalking/enna)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/enna)
 
 ## Come scegliere
 

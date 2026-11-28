@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Prato un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Prato la rilascia la Prefettura di Prato.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
+
 ## Per tipo di indagine a Prato
 
 - [Bonifica microspie](/indagini/bonifica-microspie/prato)
 - [Indagini difensive](/indagini/indagini-difensive/prato)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/prato)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/prato)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/prato)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/prato)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/prato)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/prato)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/prato)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/prato)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/prato)
+- [Stalking](/indagini/investigatore-per-stalking/prato)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/prato)
 
 ## Le verifiche da fare
 

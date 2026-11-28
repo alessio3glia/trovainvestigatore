@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Pisa un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Pisa la rilascia la Prefettura di Pisa.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
+
 ## Per tipo di indagine a Pisa
 
 - [Bonifica microspie](/indagini/bonifica-microspie/pisa)
 - [Indagini difensive](/indagini/indagini-difensive/pisa)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/pisa)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/pisa)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/pisa)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/pisa)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/pisa)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/pisa)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/pisa)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/pisa)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/pisa)
+- [Stalking](/indagini/investigatore-per-stalking/pisa)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/pisa)
 
 ## Le verifiche da fare
 

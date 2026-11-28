@@ -50,10 +50,14 @@ Il quadro completo è nella scheda [controllo dipendenti](/indagini/investigator
 
 Un istituto serio indica subito gli estremi della licenza. Per le sedi di Pescara è competente la Prefettura di Pescara; molte Prefetture pubblicano l’elenco degli istituti autorizzati.
 
-## Quanto costa
+## Quanti investigatori ci sono a Pescara
 
-Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/63/2025-10/elenco-istituti-investigazione.pdf) (pubblicato nell’ottobre 2025) gli istituti autorizzati con sede nella provincia sono 18, comprese le società di informazioni commerciali.
 
-## Ti mettiamo in contatto
+## Le tariffe a Pescara
+
+Di solito 50–90 € l’ora più IVA per agente, 500–1.200 € al giorno, più spese: [le tariffe](/guide/quanto-costa-un-investigatore-privato).
+
+## Come ti aiutiamo
 
 Con il modulo qui sotto ci dici di cosa hai bisogno a Pescara; ti ricontatta un istituto autorizzato con un preventivo. Solo i tuoi dati, mai quelli di altri.

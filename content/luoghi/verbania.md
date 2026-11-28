@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Verbania un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Verbania la rilascia la Prefettura del Verbano-Cusio-Ossola.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine a Verbania
 
 - [Bonifica microspie](/indagini/bonifica-microspie/verbania)
 - [Indagini difensive](/indagini/indagini-difensive/verbania)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/verbania)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/verbania)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/verbania)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/verbania)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/verbania)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/verbania)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/verbania)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/verbania)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/verbania)
+- [Stalking](/indagini/investigatore-per-stalking/verbania)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/verbania)
 
 ## Come scegliere
 

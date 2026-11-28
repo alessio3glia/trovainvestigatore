@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Livorno un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Livorno la rilascia la Prefettura di Livorno.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
+
 ## Per tipo di indagine a Livorno
 
 - [Bonifica microspie](/indagini/bonifica-microspie/livorno)
 - [Indagini difensive](/indagini/indagini-difensive/livorno)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/livorno)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/livorno)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/livorno)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/livorno)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/livorno)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/livorno)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/livorno)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/livorno)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/livorno)
+- [Stalking](/indagini/investigatore-per-stalking/livorno)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/livorno)
 
 ## Le verifiche da fare
 

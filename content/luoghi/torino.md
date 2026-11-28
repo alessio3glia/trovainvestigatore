@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Torino un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Torino la rilascia la Prefettura di Torino.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine a Torino
 
 - [Bonifica microspie](/indagini/bonifica-microspie/torino)
 - [Indagini difensive](/indagini/indagini-difensive/torino)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/torino)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/torino)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/torino)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/torino)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/torino)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/torino)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/torino)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/torino)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/torino)
+- [Stalking](/indagini/investigatore-per-stalking/torino)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/torino)
 
 ## Come scegliere
 

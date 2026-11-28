@@ -47,7 +47,7 @@ Un istituto serio indica subito gli estremi della licenza. Per le sedi di Padova
 
 ## I numeri del settore
 
-In Veneto l’Osservatorio Federpol contava 140 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/75/2024-09/elenco-istituti-investigazione-privati.pdf) (aggiornato al 16 settembre 2024) gli istituti autorizzati con sede nella provincia sono 39. In Veneto l’Osservatorio Federpol contava 140 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Le tariffe a Padova
 

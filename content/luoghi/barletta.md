@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Barletta un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Barletta la rilascia la Prefettura di Barletta-Andria-Trani.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine a Barletta
 
 - [Bonifica microspie](/indagini/bonifica-microspie/barletta)
 - [Indagini difensive](/indagini/indagini-difensive/barletta)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/barletta)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/barletta)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/barletta)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/barletta)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/barletta)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/barletta)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/barletta)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/barletta)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/barletta)
+- [Stalking](/indagini/investigatore-per-stalking/barletta)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/barletta)
 
 ## Le verifiche da fare
 

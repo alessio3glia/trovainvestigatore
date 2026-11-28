@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Rimini un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Rimini la rilascia la Prefettura di Rimini.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
+
 ## Per tipo di indagine a Rimini
 
 - [Bonifica microspie](/indagini/bonifica-microspie/rimini)
 - [Indagini difensive](/indagini/indagini-difensive/rimini)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/rimini)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/rimini)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/rimini)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/rimini)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/rimini)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/rimini)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/rimini)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/rimini)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/rimini)
+- [Stalking](/indagini/investigatore-per-stalking/rimini)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/rimini)
 
 ## Le verifiche da fare
 

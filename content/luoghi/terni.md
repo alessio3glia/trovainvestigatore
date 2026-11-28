@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Terni un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Terni la rilascia la Prefettura di Terni.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Umbria](/regioni/umbria).
+
 ## Per tipo di indagine a Terni
 
 - [Bonifica microspie](/indagini/bonifica-microspie/terni)
 - [Indagini difensive](/indagini/indagini-difensive/terni)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/terni)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/terni)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/terni)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/terni)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/terni)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/terni)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/terni)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/terni)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/terni)
+- [Stalking](/indagini/investigatore-per-stalking/terni)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/terni)
 
 ## Le verifiche da fare
 

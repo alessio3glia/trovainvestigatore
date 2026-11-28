@@ -47,10 +47,14 @@ Il quadro completo è nella scheda [bonifica microspie](/indagini/bonifica-micro
 
 Chiedi all’istituto numero e data della licenza e verifica che sia stata rilasciata da la Prefettura di Reggio Calabria o da un’altra Prefettura, e che copra le indagini per bonifica microspie.
 
-## I costi
+## I numeri del settore
 
-Le tariffe sono libere; la fascia più comune è 50–90 euro l’ora più IVA per agente nei servizi diurni (BusinessOnline, 2025). Dettagli in [quanto costa un investigatore](/guide/quanto-costa-un-investigatore-privato).
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/81/2025-10/elenco-istituti-di-investigazione-privata-e-o-informazioni-commerciali.pdf) (pubblicato nell’ottobre 2025) gli istituti autorizzati con sede nella provincia sono 7, comprese le società di informazioni commerciali.
 
-## Come ti aiutiamo
+## Quanto costa
+
+Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
+
+## Ti mettiamo in contatto
 
 Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.

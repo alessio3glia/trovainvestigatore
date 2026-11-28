@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Verona un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Verona la rilascia la Prefettura di Verona.** In Veneto l’Osservatorio Federpol contava 140 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Veneto](/regioni/veneto).
+
 ## Per tipo di indagine a Verona
 
 - [Bonifica microspie](/indagini/bonifica-microspie/verona)
 - [Indagini difensive](/indagini/indagini-difensive/verona)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/verona)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/verona)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/verona)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/verona)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/verona)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/verona)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/verona)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/verona)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/verona)
+- [Stalking](/indagini/investigatore-per-stalking/verona)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/verona)
 
 ## Scegliere un investigatore a Verona
 

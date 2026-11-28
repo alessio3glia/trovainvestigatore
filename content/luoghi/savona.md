@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Savona un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Savona la rilascia la Prefettura di Savona.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Liguria](/regioni/liguria).
+
 ## Per tipo di indagine a Savona
 
 - [Bonifica microspie](/indagini/bonifica-microspie/savona)
 - [Indagini difensive](/indagini/indagini-difensive/savona)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/savona)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/savona)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/savona)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/savona)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/savona)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/savona)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/savona)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/savona)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/savona)
+- [Stalking](/indagini/investigatore-per-stalking/savona)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/savona)
 
 ## Le verifiche da fare
 

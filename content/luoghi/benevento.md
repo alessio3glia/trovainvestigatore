@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Benevento un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Benevento la rilascia la Prefettura di Benevento.** In Campania l’Osservatorio Federpol contava 156 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Campania](/regioni/campania).
+
 ## Per tipo di indagine a Benevento
 
 - [Bonifica microspie](/indagini/bonifica-microspie/benevento)
 - [Indagini difensive](/indagini/indagini-difensive/benevento)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/benevento)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/benevento)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/benevento)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/benevento)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/benevento)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/benevento)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/benevento)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/benevento)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/benevento)
+- [Stalking](/indagini/investigatore-per-stalking/benevento)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/benevento)
 
 ## Come scegliere
 

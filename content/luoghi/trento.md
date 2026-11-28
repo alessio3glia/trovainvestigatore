@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Trento un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Trento la rilascia il Commissariato del Governo per la Provincia di Trento.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Trentino-Alto Adige](/regioni/trentino-alto-adige).
+
 ## Per tipo di indagine a Trento
 
 - [Bonifica microspie](/indagini/bonifica-microspie/trento)
 - [Indagini difensive](/indagini/indagini-difensive/trento)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/trento)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/trento)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/trento)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/trento)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/trento)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/trento)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/trento)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/trento)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/trento)
+- [Stalking](/indagini/investigatore-per-stalking/trento)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/trento)
 
 ## Come scegliere
 

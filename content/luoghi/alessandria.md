@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Alessandria un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Alessandria la rilascia la Prefettura di Alessandria.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine ad Alessandria
 
 - [Bonifica microspie](/indagini/bonifica-microspie/alessandria)
 - [Indagini difensive](/indagini/indagini-difensive/alessandria)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/alessandria)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/alessandria)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/alessandria)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/alessandria)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/alessandria)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/alessandria)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/alessandria)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/alessandria)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/alessandria)
+- [Stalking](/indagini/investigatore-per-stalking/alessandria)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/alessandria)
 
 ## Le verifiche da fare
 

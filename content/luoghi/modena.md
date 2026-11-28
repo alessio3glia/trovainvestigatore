@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Modena un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Modena la rilascia la Prefettura di Modena.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
+
 ## Per tipo di indagine a Modena
 
 - [Bonifica microspie](/indagini/bonifica-microspie/modena)
 - [Indagini difensive](/indagini/indagini-difensive/modena)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/modena)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/modena)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/modena)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/modena)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/modena)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/modena)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/modena)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/modena)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/modena)
+- [Stalking](/indagini/investigatore-per-stalking/modena)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/modena)
 
 ## Scegliere un investigatore a Modena
 

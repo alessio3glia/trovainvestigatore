@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Trieste un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Trieste la rilascia la Prefettura di Trieste.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Friuli Venezia Giulia](/regioni/friuli-venezia-giulia).
+
 ## Per tipo di indagine a Trieste
 
 - [Bonifica microspie](/indagini/bonifica-microspie/trieste)
 - [Indagini difensive](/indagini/indagini-difensive/trieste)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/trieste)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/trieste)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/trieste)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/trieste)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/trieste)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/trieste)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/trieste)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/trieste)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/trieste)
+- [Stalking](/indagini/investigatore-per-stalking/trieste)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/trieste)
 
 ## Le verifiche da fare
 

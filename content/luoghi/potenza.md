@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Potenza un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Potenza la rilascia la Prefettura di Potenza.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Basilicata](/regioni/basilicata).
+
 ## Per tipo di indagine a Potenza
 
 - [Bonifica microspie](/indagini/bonifica-microspie/potenza)
 - [Indagini difensive](/indagini/indagini-difensive/potenza)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/potenza)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/potenza)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/potenza)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/potenza)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/potenza)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/potenza)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/potenza)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/potenza)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/potenza)
+- [Stalking](/indagini/investigatore-per-stalking/potenza)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/potenza)
 
 ## Scegliere un investigatore a Potenza
 

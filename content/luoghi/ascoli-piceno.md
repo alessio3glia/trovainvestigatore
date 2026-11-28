@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Ascoli Piceno un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Ascoli Piceno la rilascia la Prefettura di Ascoli Piceno.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Marche](/regioni/marche).
+
 ## Per tipo di indagine ad Ascoli Piceno
 
 - [Bonifica microspie](/indagini/bonifica-microspie/ascoli-piceno)
 - [Indagini difensive](/indagini/indagini-difensive/ascoli-piceno)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/ascoli-piceno)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/ascoli-piceno)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/ascoli-piceno)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/ascoli-piceno)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/ascoli-piceno)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/ascoli-piceno)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/ascoli-piceno)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/ascoli-piceno)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/ascoli-piceno)
+- [Stalking](/indagini/investigatore-per-stalking/ascoli-piceno)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/ascoli-piceno)
 
 ## Scegliere un investigatore ad Ascoli Piceno
 

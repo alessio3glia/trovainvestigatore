@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Siena un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Siena la rilascia la Prefettura di Siena.** In Toscana l’Osservatorio Federpol contava 141 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Toscana](/regioni/toscana).
+
 ## Per tipo di indagine a Siena
 
 - [Bonifica microspie](/indagini/bonifica-microspie/siena)
 - [Indagini difensive](/indagini/indagini-difensive/siena)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/siena)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/siena)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/siena)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/siena)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/siena)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/siena)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/siena)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/siena)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/siena)
+- [Stalking](/indagini/investigatore-per-stalking/siena)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/siena)
 
 ## Le verifiche da fare
 

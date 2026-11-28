@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Aosta un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Aosta la rilascia la Presidenza della Regione Valle d’Aosta, che in regione svolge le funzioni prefettizie.** In Valle d’Aosta l’Osservatorio Federpol contava 6 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Valle d’Aosta](/regioni/valle-d-aosta).
+
 ## Per tipo di indagine ad Aosta
 
 - [Bonifica microspie](/indagini/bonifica-microspie/aosta)
 - [Indagini difensive](/indagini/indagini-difensive/aosta)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/aosta)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/aosta)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/aosta)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/aosta)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/aosta)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/aosta)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/aosta)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/aosta)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/aosta)
+- [Stalking](/indagini/investigatore-per-stalking/aosta)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/aosta)
 
 ## Scegliere un investigatore ad Aosta
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Macerata un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Macerata la rilascia la Prefettura di Macerata.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Marche](/regioni/marche).
+
 ## Per tipo di indagine a Macerata
 
 - [Bonifica microspie](/indagini/bonifica-microspie/macerata)
 - [Indagini difensive](/indagini/indagini-difensive/macerata)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/macerata)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/macerata)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/macerata)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/macerata)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/macerata)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/macerata)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/macerata)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/macerata)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/macerata)
+- [Stalking](/indagini/investigatore-per-stalking/macerata)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/macerata)
 
 ## Scegliere un investigatore a Macerata
 

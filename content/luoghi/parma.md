@@ -21,19 +21,25 @@ aggiornato: '2026-11-28'
 
 # Investigatore privato a Parma
 
-**Per lavorare a Parma un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Parma la rilascia la Prefettura di Parma.** In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
+**Per lavorare a Parma un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Parma la rilascia la Prefettura di Parma.** Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/66/2024-06/investigazioni.pdf) (pubblicato nel giugno 2024) gli istituti autorizzati con sede nella provincia sono 12. In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
+
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Emilia-Romagna](/regioni/emilia-romagna).
 
 ## Per tipo di indagine a Parma
 
 - [Bonifica microspie](/indagini/bonifica-microspie/parma)
 - [Indagini difensive](/indagini/indagini-difensive/parma)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/parma)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/parma)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/parma)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/parma)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/parma)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/parma)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/parma)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/parma)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/parma)
+- [Stalking](/indagini/investigatore-per-stalking/parma)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/parma)
 
 ## Come scegliere
 

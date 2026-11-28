@@ -52,7 +52,7 @@ Chiedi all’istituto numero e data della licenza e verifica che sia stata rilas
 
 ## I numeri del settore
 
-In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/66/2024-06/investigazioni.pdf) (pubblicato nel giugno 2024) gli istituti autorizzati con sede nella provincia sono 12. In Emilia-Romagna l’Osservatorio Federpol contava 144 titolari di licenza investigativa nel triennio 2021-2023.
 
 ## Quanto costa
 

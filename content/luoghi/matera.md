@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Matera un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Matera la rilascia la Prefettura di Matera.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Basilicata](/regioni/basilicata).
+
 ## Per tipo di indagine a Matera
 
 - [Bonifica microspie](/indagini/bonifica-microspie/matera)
 - [Indagini difensive](/indagini/indagini-difensive/matera)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/matera)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/matera)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/matera)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/matera)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/matera)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/matera)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/matera)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/matera)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/matera)
+- [Stalking](/indagini/investigatore-per-stalking/matera)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/matera)
 
 ## Scegliere un investigatore a Matera
 

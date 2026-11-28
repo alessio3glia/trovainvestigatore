@@ -47,10 +47,14 @@ Il quadro completo è nella scheda [concorrenza sleale](/indagini/investigatore-
 
 La licenza è personale e la rilascia il Prefetto: per un istituto con sede a Reggio Calabria è la Prefettura di Reggio Calabria. Chiedine gli estremi prima di firmare.
 
+## Investigatori in Calabria
+
+Nell’[elenco ufficiale della Prefettura](https://prefettura.interno.gov.it/sites/default/files/81/2025-10/elenco-istituti-di-investigazione-privata-e-o-informazioni-commerciali.pdf) (pubblicato nell’ottobre 2025) gli istituti autorizzati con sede nella provincia sono 7, comprese le società di informazioni commerciali.
+
 ## Le tariffe a Reggio Calabria
 
 Chiedi un preventivo scritto: ore, agenti, spese e relazione finale. I riferimenti di mercato sono in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
 
 ## Come ti aiutiamo
 
-Con il modulo qui sotto ci dici di cosa hai bisogno a Reggio Calabria; ti ricontatta un istituto autorizzato con un preventivo. Solo i tuoi dati, mai quelli di altri.
+Indicaci città e tipo di indagine: ti mettiamo in contatto con istituti con licenza del Prefetto verificata. Noi non svolgiamo indagini.

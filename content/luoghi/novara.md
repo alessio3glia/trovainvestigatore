@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Novara un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Novara la rilascia la Prefettura di Novara.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine a Novara
 
 - [Bonifica microspie](/indagini/bonifica-microspie/novara)
 - [Indagini difensive](/indagini/indagini-difensive/novara)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/novara)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/novara)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/novara)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/novara)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/novara)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/novara)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/novara)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/novara)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/novara)
+- [Stalking](/indagini/investigatore-per-stalking/novara)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/novara)
 
 ## Le verifiche da fare
 

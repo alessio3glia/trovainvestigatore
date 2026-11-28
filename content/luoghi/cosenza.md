@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Cosenza un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Cosenza la rilascia la Prefettura di Cosenza.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Calabria](/regioni/calabria).
+
 ## Per tipo di indagine a Cosenza
 
 - [Bonifica microspie](/indagini/bonifica-microspie/cosenza)
 - [Indagini difensive](/indagini/indagini-difensive/cosenza)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/cosenza)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/cosenza)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/cosenza)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/cosenza)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/cosenza)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/cosenza)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/cosenza)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/cosenza)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/cosenza)
+- [Stalking](/indagini/investigatore-per-stalking/cosenza)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/cosenza)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Andria un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Andria la rilascia la Prefettura di Barletta-Andria-Trani.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine ad Andria
 
 - [Bonifica microspie](/indagini/bonifica-microspie/andria)
 - [Indagini difensive](/indagini/indagini-difensive/andria)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/andria)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/andria)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/andria)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/andria)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/andria)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/andria)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/andria)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/andria)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/andria)
+- [Stalking](/indagini/investigatore-per-stalking/andria)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/andria)
 
 ## Scegliere un investigatore ad Andria
 

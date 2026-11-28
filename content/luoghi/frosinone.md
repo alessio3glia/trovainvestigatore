@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Frosinone un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Frosinone la rilascia la Prefettura di Frosinone.** In Lazio l’Osservatorio Federpol contava 283 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lazio](/regioni/lazio).
+
 ## Per tipo di indagine a Frosinone
 
 - [Bonifica microspie](/indagini/bonifica-microspie/frosinone)
 - [Indagini difensive](/indagini/indagini-difensive/frosinone)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/frosinone)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/frosinone)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/frosinone)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/frosinone)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/frosinone)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/frosinone)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/frosinone)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/frosinone)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/frosinone)
+- [Stalking](/indagini/investigatore-per-stalking/frosinone)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/frosinone)
 
 ## Le verifiche da fare
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Brindisi un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Brindisi la rilascia la Prefettura di Brindisi.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Puglia](/regioni/puglia).
+
 ## Per tipo di indagine a Brindisi
 
 - [Bonifica microspie](/indagini/bonifica-microspie/brindisi)
 - [Indagini difensive](/indagini/indagini-difensive/brindisi)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/brindisi)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/brindisi)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/brindisi)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/brindisi)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/brindisi)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/brindisi)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/brindisi)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/brindisi)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/brindisi)
+- [Stalking](/indagini/investigatore-per-stalking/brindisi)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/brindisi)
 
 ## Scegliere un investigatore a Brindisi
 

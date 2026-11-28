@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Genova un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Genova la rilascia la Prefettura di Genova.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Liguria](/regioni/liguria).
+
 ## Per tipo di indagine a Genova
 
 - [Bonifica microspie](/indagini/bonifica-microspie/genova)
 - [Indagini difensive](/indagini/indagini-difensive/genova)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/genova)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/genova)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/genova)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/genova)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/genova)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/genova)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/genova)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/genova)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/genova)
+- [Stalking](/indagini/investigatore-per-stalking/genova)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/genova)
 
 ## Le verifiche da fare
 

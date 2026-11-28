@@ -465,6 +465,131 @@ s('investigatore-per-affidamento-dei-figli', 'Investigatore privato per l’affi
 - Sempre d’accordo con l’**avvocato**, che sa cosa serve nella causa.
 ''')
 
+s('investigatore-per-stalking', 'Investigatore privato per stalking: raccogliere le prove degli atti persecutori',
+  'Lo stalking è reato (art. 612-bis c.p., reclusione da uno a sei anni e sei mesi) e di regola si procede a querela, da presentare entro sei mesi. Un investigatore può documentare appostamenti, pedinamenti e presenze ripetute della persona molesta in luoghi pubblici, utili alla denuncia o all’ammonimento del Questore.',
+  'persone', 'Stalking',
+  {'Reato': 'atti persecutori, art. 612-bis c.p.', 'Pena': 'reclusione da 1 anno a 6 anni e 6 mesi', 'Querela': 'entro sei mesi; d’ufficio se la vittima è minore o con disabilità', 'Cosa documenta': 'presenze, appostamenti, inseguimenti in luoghi pubblici'},
+  [('Serve un investigatore per denunciare lo stalking?', 'No: la denuncia si presenta a Polizia o Carabinieri. L’investigatore serve a raccogliere in modo ordinato prove di condotte ripetute, che l’avvocato può allegare.'),
+   ('Entro quando si presenta la querela per stalking?', 'Entro sei mesi, secondo l’art. 612-bis del codice penale. Si procede d’ufficio se la vittima è minore o persona con disabilità, o se il fatto è connesso a un altro reato procedibile d’ufficio.'),
+   ('Se sono in pericolo cosa faccio?', 'Chiama subito il 112. Il numero antiviolenza e stalking 1522 è gratuito e attivo 24 ore su 24. L’investigatore non sostituisce le forze dell’ordine.')],
+  ['cp612bis', 'tulps134', 'garante', 'prezzi'],
+  '''
+# Investigatore privato per stalking: raccogliere le prove degli atti persecutori
+
+**Chi con condotte ripetute minaccia o molesta qualcuno fino a causargli ansia o paura, o a costringerlo a cambiare abitudini, commette il reato di atti persecutori (art. 612-bis c.p.): la pena è la reclusione da uno a sei anni e sei mesi. Le prove contano, perché il reato si fonda sulla ripetizione: un investigatore può documentarla.**
+
+## Prima di tutto: la sicurezza
+
+Se sei in pericolo chiama il **112**. Il **1522**, numero antiviolenza e stalking, è gratuito e attivo giorno e notte. L’investigatore raccoglie prove: non protegge e non sostituisce le forze dell’ordine.
+
+## Cosa può documentare l’investigatore
+
+- **Presenze ripetute** della persona sotto casa, al lavoro, nei luoghi che frequenti.
+- **Pedinamenti** e appostamenti, con date, orari e fotografie in luoghi pubblici.
+- Una **relazione** cronologica che l’avvocato può allegare alla querela o alla richiesta di ammonimento al Questore.
+
+## Cosa conservi tu
+
+Messaggi, email, chiamate, regali indesiderati: salvali senza cancellare nulla. Sono tuoi e puoi consegnarli all’avvocato. Non serve, e non è lecito, entrare nel telefono o negli account dell’altra persona.
+
+## I tempi
+
+Di regola si procede **a querela**, da presentare **entro sei mesi**; la remissione può essere solo processuale e la querela diventa irrevocabile se ci sono state minacce gravi ripetute. Si procede d’ufficio se la vittima è un minore o una persona con disabilità.
+''')
+
+s('investigatore-per-frodi-assicurative', 'Investigatore privato per frodi assicurative: sinistri falsi e danni simulati',
+  'Denunciare un sinistro mai accaduto, gonfiare un infortunio o danneggiare i propri beni per incassare l’indennizzo è reato (art. 642 c.p., reclusione da uno a cinque anni, a querela). Le indagini in ambito assicurativo sono una delle attività che la licenza del Prefetto può autorizzare (D.M. 269/2010).',
+  'legge', 'Frodi assicurative',
+  {'Reato': 'art. 642 c.p.', 'Pena': 'reclusione da 1 a 5 anni, aumentata se la frode riesce', 'Procedibilità': 'a querela dell’assicuratore', 'Licenza': 'indagini in ambito assicurativo (D.M. 269/2010)'},
+  [('Chi incarica l’investigatore per una frode assicurativa?', 'Di solito la compagnia o il suo liquidatore; può farlo anche chi subisce una richiesta di risarcimento sospetta, tramite il proprio avvocato.'),
+   ('Cosa può verificare l’investigatore?', 'La dinamica del sinistro, i testimoni, i luoghi, e se chi dichiara lesioni gravi svolge in pubblico attività incompatibili. Non può accedere a cartelle cliniche o banche dati riservate.'),
+   ('La frode assicurativa si persegue d’ufficio?', 'No: secondo l’art. 642 c.p. il delitto è punibile a querela della persona offesa, cioè dell’assicuratore.')],
+  ['cp642', 'dm269', 'garante', 'prezzi'],
+  '''
+# Investigatore privato per frodi assicurative: sinistri falsi e danni simulati
+
+**L’art. 642 del codice penale punisce con la reclusione da uno a cinque anni chi, per incassare un indennizzo, danneggia o nasconde i propri beni, falsifica una polizza, si procura o aggrava una lesione, denuncia un sinistro mai avvenuto o altera le prove di un sinistro. Se l’indennizzo viene ottenuto, la pena aumenta.**
+
+## Cosa verifica l’investigatore
+
+| Verifica | Come |
+|---|---|
+| Dinamica del sinistro | sopralluogo, rilievi, ricostruzione |
+| Testimoni | identità, rapporti con le parti, coerenza delle versioni |
+| Lesioni dichiarate | osservazione in luoghi pubblici di attività incompatibili |
+| Precedenti | ricorrenza di nomi, veicoli, officine nei sinistri |
+
+## La licenza giusta
+
+Il D.M. 269/2010 distingue i tipi di indagine che la licenza può autorizzare: quelle in **ambito assicurativo** sono una voce a sé. Chiedi all’istituto di mostrarti la licenza e controlla che la comprenda.
+
+## I limiti
+
+Niente accessi a **cartelle cliniche**, conti o banche dati riservate, niente riprese dentro le abitazioni: le prove raccolte così sono inutilizzabili e espongono a responsabilità penali.
+''')
+
+s('investigatore-per-assegno-di-mantenimento', 'Investigatore privato per l’assegno di mantenimento: convivenza e redditi dell’ex',
+  'Se l’ex coniuge che riceve l’assegno di divorzio avvia una convivenza stabile, perde la parte assistenziale dell’assegno ma può conservare quella compensativa (Cassazione, Sezioni Unite, 32198/2021). Un investigatore può documentare la convivenza e il tenore di vita in luoghi pubblici, per chiedere la revisione al giudice.',
+  'famiglia', 'Assegno di mantenimento',
+  {'Cosa documenta': 'convivenza stabile, tenore di vita, attività lavorative', 'Effetto della convivenza': 'cade la parte assistenziale, resta quella compensativa', 'Riferimento': 'Cass. Sezioni Unite 32198/2021', 'Dove': 'luoghi pubblici'},
+  [('Se l’ex convive con un’altra persona smetto di pagare l’assegno?', 'No, non automaticamente. Va chiesta la revisione al giudice: secondo le Sezioni Unite (32198/2021) una convivenza stabile fa venire meno la componente assistenziale, non quella compensativa.'),
+   ('Come si prova la convivenza?', 'Con elementi che mostrino una relazione stabile: presenza abituale nella stessa casa, vita comune, spese condivise. L’investigatore li documenta in luoghi pubblici con relazione e fotografie.'),
+   ('L’investigatore può controllare i conti dell’ex?', 'No. Può raccogliere informazioni lecite su attività e tenore di vita; i dati bancari si chiedono al giudice tramite l’avvocato.')],
+  ['su32198', 'cc151', 'garante', 'prezzi'],
+  '''
+# Investigatore privato per l’assegno di mantenimento: convivenza e redditi dell’ex
+
+**L’assegno di divorzio non si sospende da solo. Se le condizioni cambiano, per esempio perché l’ex coniuge inizia una convivenza stabile o ha redditi non dichiarati, si chiede al giudice di rivederlo. Con la sentenza 32198 del 5 novembre 2021 le Sezioni Unite hanno stabilito che la nuova convivenza stabile fa cadere la parte assistenziale dell’assegno, ma non quella compensativa.**
+
+## Cosa serve dimostrare
+
+- **Convivenza stabile**: una vita comune continuativa, non frequentazioni occasionali.
+- **Redditi o attività** non dichiarati: un lavoro svolto in modo visibile, un’attività commerciale.
+- **Tenore di vita** incompatibile con quanto dichiarato in causa.
+
+## Cosa fa l’investigatore
+
+Osserva e documenta in **luoghi pubblici**: ingressi e uscite abituali dalla stessa abitazione, spostamenti comuni, presenza su un luogo di lavoro. Consegna una **relazione** con date, orari e fotografie, che l’avvocato valuta per il ricorso.
+
+## Cosa non fa
+
+Non accede a conti correnti, dichiarazioni dei redditi o dati riservati: quelli si ottengono tramite il giudice. Non riprende l’interno delle abitazioni.
+''')
+
+s('verifiche-su-soci-e-aziende', 'Verifiche su soci, clienti e aziende: informazioni commerciali e due diligence',
+  'Prima di un affare, di una fornitura importante o dell’ingresso di un socio si può incaricare un istituto autorizzato di raccogliere informazioni commerciali: solidità, protesti, procedure, cariche, reputazione. È un’attività distinta dalle indagini, che la licenza del Prefetto deve prevedere (D.M. 269/2010).',
+  'lavoro', 'Verifiche aziendali',
+  {'Attività': 'informazioni commerciali (D.M. 269/2010)', 'Su chi': 'imprese, soci, amministratori, clienti e fornitori', 'Cosa': 'cariche, bilanci, protesti, procedure, reputazione', 'Licenza': 'del Prefetto, art. 134 TULPS'},
+  [('Un’agenzia di informazioni commerciali deve avere la licenza?', 'Sì: anche la raccolta di informazioni commerciali per conto di terzi è soggetta alla licenza del Prefetto (art. 134 TULPS) ed è regolata dal D.M. 269/2010.'),
+   ('Che differenza c’è con un’indagine aziendale?', 'Le informazioni commerciali raccolgono e valutano dati economici e reputazionali; l’indagine aziendale accerta fatti specifici, come furti interni o concorrenza sleale. Sono voci diverse della licenza.'),
+   ('Posso fare queste verifiche da solo?', 'In parte sì: visure camerali e bilanci sono pubblici. L’istituto aggiunge la ricerca sul territorio, l’analisi dei collegamenti e una valutazione scritta.')],
+  ['dm269', 'tulps134', 'gdpr', 'prezzi'],
+  '''
+# Verifiche su soci, clienti e aziende: informazioni commerciali e due diligence
+
+**Prima di firmare con un nuovo socio, concedere una dilazione importante a un cliente o affidare una fornitura, conviene sapere con chi si tratta. La raccolta di informazioni commerciali per conto di terzi è un’attività autorizzata dal Prefetto (art. 134 TULPS) e regolata dal D.M. 269/2010, distinta dalle indagini vere e proprie.**
+
+## Cosa si verifica
+
+| Ambito | Esempi |
+|---|---|
+| Impresa | sede reale, attività effettiva, bilanci, dipendenti |
+| Persone | cariche attuali e passate, partecipazioni, collegamenti |
+| Affidabilità | protesti, pregiudizievoli, procedure concorsuali |
+| Reputazione | contenziosi noti, notizie di stampa, rapporti con il territorio |
+
+## Quando serve
+
+- Ingresso di un **socio** o cessione di quote.
+- **Clienti** con fidi o pagamenti dilazionati elevati.
+- **Fornitori** strategici o esteri.
+- **Acquisizione** di un’azienda o di un ramo.
+
+## I limiti
+
+Le informazioni devono essere lecite e pertinenti allo scopo (GDPR): niente dati sanitari, giudiziari ottenuti illecitamente o accessi a banche dati riservate.
+''')
+
 if __name__ == '__main__':
     for x in G:
         meta = {k: x[k] for k in ('titolo', 'descrizione', 'tema', 'breve', 'dati', 'faq', 'fonti')}

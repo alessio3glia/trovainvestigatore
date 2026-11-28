@@ -45,8 +45,25 @@ def citta(cs):
     uff = UFFICIO.get(cs, f'la Prefettura {di(n)}')
     return dict(slug=cs, nome=n, A=art(n), D=di(n), regione=reg, ufficio=uff)
 
+ELENCHI = {
+    'ancona': (5, 'aggiornato al 23 gennaio 2025', 'https://prefettura.interno.gov.it/sites/default/files/2025-01/elenco-istituti-investigazioni-privata-autorizzati-23.01.2025_0.pdf'),
+    'firenze': (28, 'aggiornato al 12 gennaio 2026', 'https://prefettura.interno.gov.it/sites/default/files/0/2026-01/elenco-istituti-investigazioni-al-12.1.2026.pdf'),
+    'lodi': (2, 'pubblicato nel giugno 2024', 'https://prefettura.interno.gov.it/sites/default/files/91/2024-06/istituti_di_investigazione_e_informazioni_commerciali.pdf'),
+    'milano': (161, 'aggiornato al 24 novembre 2026', 'https://prefettura.interno.gov.it/sites/default/files/5/2026-11/elenco_istituti_di_investigazioni_e_informazioni-commerciali-milano_al_24-novembre-2026.pdf'),
+    'padova': (39, 'aggiornato al 16 settembre 2024', 'https://prefettura.interno.gov.it/sites/default/files/75/2024-09/elenco-istituti-investigazione-privati.pdf'),
+    'palermo': (15, 'aggiornato al 16 febbraio 2026', 'https://prefettura.interno.gov.it/sites/default/files/61/2026-02/elenco-istituti-investigazione-privata.pdf'),
+    'parma': (12, 'pubblicato nel giugno 2024', 'https://prefettura.interno.gov.it/sites/default/files/66/2024-06/investigazioni.pdf'),
+    'pavia': (8, 'pubblicato nell’aprile 2026', 'https://prefettura.interno.gov.it/sites/default/files/60/2026-04/elenco-istituti-investigazione-pavia.pdf'),
+    'pescara': (18, 'pubblicato nell’ottobre 2025', 'https://prefettura.interno.gov.it/sites/default/files/63/2025-10/elenco-istituti-investigazione.pdf'),
+    'reggio-calabria': (7, 'pubblicato nell’ottobre 2025', 'https://prefettura.interno.gov.it/sites/default/files/81/2025-10/elenco-istituti-di-investigazione-privata-e-o-informazioni-commerciali.pdf'),
+    'udine': (10, 'aggiornato al 15 giugno 2026', 'https://prefettura.interno.gov.it/sites/default/files/13/2026-06/elenco-istituti-di-investigazione-provincia-udine-aggiornato-al-15-giugno-2026.pdf'),
+}
+
 def dato_locale(c):
     righe = []
+    if c['slug'] in ELENCHI:
+        n, d, u = ELENCHI[c['slug']]
+        righe.append(f'Nell’[elenco ufficiale della Prefettura]({u}) ({d}) gli istituti autorizzati con sede nella provincia sono {n}' + (', comprese le società di informazioni commerciali' if c['slug'] in ('milano', 'lodi', 'udine', 'reggio-calabria', 'pescara') else '') + '.')
     if c['slug'] in FEDERPOL_CITTA: righe.append(FEDERPOL_CITTA[c['slug']])
     if c['regione'] in FEDERPOL_REG:
         righe.append(f'In {c["regione"]} l’Osservatorio Federpol contava {FEDERPOL_REG[c["regione"]]} titolari di licenza investigativa nel triennio 2021-2023.')
@@ -98,6 +115,7 @@ def hub(c, schede):
         return x[int(hashlib.md5(f'hub{c["slug"]}{sale[0]}'.encode()).hexdigest(), 16) % len(x)]
     corpo = [f'# Investigatore privato {A}',
              f'**Per lavorare {A} un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede {D} la rilascia {c["ufficio"]}.**' + (f' {loc}' if loc else ''),
+             f'Le altre città e le Prefetture della regione sono nella pagina [investigatori {c["regione"]}](/regioni/{re.sub(r"[^a-z]+", "-", c["regione"].lower().replace("’", "-")).strip("-")}).',
              f'## Per tipo di indagine {A}', '\n'.join(f'- [{b}](/indagini/{s}/{c["slug"]})' for s, b in schede),
              v('## Come scegliere', f'## Scegliere un investigatore {A}', '## Le verifiche da fare'),
              v('[Licenza](/guide/licenza-investigatore-privato), [incarico scritto](/guide/incarico-all-investigatore-e-privacy) e [preventivo](/guide/quanto-costa-un-investigatore-privato): le tre verifiche prima di firmare.',

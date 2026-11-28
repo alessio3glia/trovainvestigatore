@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Salerno un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Salerno la rilascia la Prefettura di Salerno.** In Campania l’Osservatorio Federpol contava 156 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Campania](/regioni/campania).
+
 ## Per tipo di indagine a Salerno
 
 - [Bonifica microspie](/indagini/bonifica-microspie/salerno)
 - [Indagini difensive](/indagini/indagini-difensive/salerno)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/salerno)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/salerno)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/salerno)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/salerno)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/salerno)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/salerno)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/salerno)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/salerno)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/salerno)
+- [Stalking](/indagini/investigatore-per-stalking/salerno)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/salerno)
 
 ## Come scegliere
 

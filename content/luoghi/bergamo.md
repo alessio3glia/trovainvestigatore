@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Bergamo un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Bergamo la rilascia la Prefettura di Bergamo.** In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lombardia](/regioni/lombardia).
+
 ## Per tipo di indagine a Bergamo
 
 - [Bonifica microspie](/indagini/bonifica-microspie/bergamo)
 - [Indagini difensive](/indagini/indagini-difensive/bergamo)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/bergamo)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/bergamo)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/bergamo)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/bergamo)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/bergamo)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/bergamo)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/bergamo)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/bergamo)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/bergamo)
+- [Stalking](/indagini/investigatore-per-stalking/bergamo)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/bergamo)
 
 ## Come scegliere
 

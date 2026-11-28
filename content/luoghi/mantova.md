@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Mantova un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Mantova la rilascia la Prefettura di Mantova.** In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lombardia](/regioni/lombardia).
+
 ## Per tipo di indagine a Mantova
 
 - [Bonifica microspie](/indagini/bonifica-microspie/mantova)
 - [Indagini difensive](/indagini/indagini-difensive/mantova)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/mantova)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/mantova)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/mantova)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/mantova)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/mantova)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/mantova)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/mantova)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/mantova)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/mantova)
+- [Stalking](/indagini/investigatore-per-stalking/mantova)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/mantova)
 
 ## Scegliere un investigatore a Mantova
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare ad Asti un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Asti la rilascia la Prefettura di Asti.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Piemonte](/regioni/piemonte).
+
 ## Per tipo di indagine ad Asti
 
 - [Bonifica microspie](/indagini/bonifica-microspie/asti)
 - [Indagini difensive](/indagini/indagini-difensive/asti)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/asti)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/asti)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/asti)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/asti)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/asti)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/asti)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/asti)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/asti)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/asti)
+- [Stalking](/indagini/investigatore-per-stalking/asti)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/asti)
 
 ## Le verifiche da fare
 

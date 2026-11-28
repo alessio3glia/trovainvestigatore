@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Sondrio un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Sondrio la rilascia la Prefettura di Sondrio.** In Lombardia l’Osservatorio Federpol contava 309 titolari di licenza investigativa nel triennio 2021-2023.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Lombardia](/regioni/lombardia).
+
 ## Per tipo di indagine a Sondrio
 
 - [Bonifica microspie](/indagini/bonifica-microspie/sondrio)
 - [Indagini difensive](/indagini/indagini-difensive/sondrio)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/sondrio)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/sondrio)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/sondrio)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/sondrio)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/sondrio)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/sondrio)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/sondrio)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/sondrio)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/sondrio)
+- [Stalking](/indagini/investigatore-per-stalking/sondrio)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/sondrio)
 
 ## Come scegliere
 

@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Nuoro un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Nuoro la rilascia la Prefettura di Nuoro.** Secondo l’Osservatorio Federpol 2021-2023, a Nuoro risultava una sola sede operativa: conviene considerare anche istituti delle province vicine.
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Sardegna](/regioni/sardegna).
+
 ## Per tipo di indagine a Nuoro
 
 - [Bonifica microspie](/indagini/bonifica-microspie/nuoro)
 - [Indagini difensive](/indagini/indagini-difensive/nuoro)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/nuoro)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/nuoro)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/nuoro)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/nuoro)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/nuoro)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/nuoro)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/nuoro)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/nuoro)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/nuoro)
+- [Stalking](/indagini/investigatore-per-stalking/nuoro)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/nuoro)
 
 ## Le verifiche da fare
 

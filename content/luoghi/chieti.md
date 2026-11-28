@@ -23,17 +23,23 @@ aggiornato: '2026-11-28'
 
 **Per lavorare a Chieti un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Chieti la rilascia la Prefettura di Chieti.**
 
+Le altre città e le Prefetture della regione sono nella pagina [investigatori Abruzzo](/regioni/abruzzo).
+
 ## Per tipo di indagine a Chieti
 
 - [Bonifica microspie](/indagini/bonifica-microspie/chieti)
 - [Indagini difensive](/indagini/indagini-difensive/chieti)
 - [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/chieti)
+- [Assegno di mantenimento](/indagini/investigatore-per-assegno-di-mantenimento/chieti)
 - [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/chieti)
 - [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/chieti)
+- [Frodi assicurative](/indagini/investigatore-per-frodi-assicurative/chieti)
 - [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/chieti)
 - [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/chieti)
 - [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/chieti)
 - [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/chieti)
+- [Stalking](/indagini/investigatore-per-stalking/chieti)
+- [Verifiche aziendali](/indagini/verifiche-su-soci-e-aziende/chieti)
 
 ## Come scegliere
 
