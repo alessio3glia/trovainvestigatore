@@ -1,0 +1,44 @@
+---
+titolo: 'Investigatore privato a Trento: licenza, costi e tipi di indagine'
+descrizione: 'Investigatori privati a Trento: chi rilascia la licenza (Commissariato del Governo per Provincia di Trento), quanto costano e le pagine per infedeltà, dipendenti, debitori, microspie e altre indagini.'
+luogo: Trento
+dati:
+  Città: Trento (Trentino-Alto Adige)
+  Licenza: Il Commissariato del Governo per la Provincia di Trento
+faq:
+- d: Come verifico un investigatore privato a Trento?
+  r: Chiedi gli estremi della licenza del Prefetto; per le sedi di Trento è competente il Commissariato del Governo per la Provincia di Trento.
+fonti:
+- nome: R.D. 18 giugno 1931, n. 773 (TULPS), art. 134
+  url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1931-06-18;773~art134
+- nome: AGI, dati dell’Osservatorio Federpol 2021-2023 (26/02/2026)
+  url: https://www.agi.it/cronaca/news/2026-02-26/perche-italiani-contattano-detective-35807388/
+- nome: 'Ministero dell’Interno, Prefetture: istituti di investigazione privata'
+  url: https://prefettura.interno.gov.it/
+pubblicato: '2026-11-28'
+aggiornato: '2026-11-28'
+---
+
+# Investigatore privato a Trento
+
+**Per lavorare a Trento un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Trento la rilascia il Commissariato del Governo per la Provincia di Trento.**
+
+## Per tipo di indagine a Trento
+
+- [Bonifica microspie](/indagini/bonifica-microspie/trento)
+- [Indagini difensive](/indagini/indagini-difensive/trento)
+- [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/trento)
+- [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/trento)
+- [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/trento)
+- [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/trento)
+- [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/trento)
+- [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/trento)
+- [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/trento)
+
+## Come scegliere
+
+Cosa è lecito e cosa no è in [cosa può fare un investigatore](/guide/cosa-puo-fare-un-investigatore-privato); i prezzi di mercato in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
+
+## Come funziona il servizio
+
+Il contatto è gratuito e senza impegno: l’incarico, se decidi, lo firmi direttamente con l’istituto.

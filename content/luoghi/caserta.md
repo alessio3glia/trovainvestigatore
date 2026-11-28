@@ -1,0 +1,44 @@
+---
+titolo: 'Investigatore privato a Caserta: licenza, costi e tipi di indagine'
+descrizione: 'Investigatori privati a Caserta: chi rilascia la licenza (Prefettura di Caserta), quanto costano e le pagine per infedeltà, dipendenti, debitori, microspie e altre indagini.'
+luogo: Caserta
+dati:
+  Città: Caserta (Campania)
+  Licenza: La Prefettura di Caserta
+faq:
+- d: Come verifico un investigatore privato a Caserta?
+  r: Chiedi gli estremi della licenza del Prefetto; per le sedi di Caserta è competente la Prefettura di Caserta.
+fonti:
+- nome: R.D. 18 giugno 1931, n. 773 (TULPS), art. 134
+  url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1931-06-18;773~art134
+- nome: AGI, dati dell’Osservatorio Federpol 2021-2023 (26/02/2026)
+  url: https://www.agi.it/cronaca/news/2026-02-26/perche-italiani-contattano-detective-35807388/
+- nome: 'Ministero dell’Interno, Prefetture: istituti di investigazione privata'
+  url: https://prefettura.interno.gov.it/
+pubblicato: '2026-11-28'
+aggiornato: '2026-11-28'
+---
+
+# Investigatore privato a Caserta
+
+**Per lavorare a Caserta un investigatore privato deve avere la licenza del Prefetto (art. 134 TULPS): per gli istituti con sede di Caserta la rilascia la Prefettura di Caserta.** In Campania l’Osservatorio Federpol contava 156 titolari di licenza investigativa nel triennio 2021-2023.
+
+## Per tipo di indagine a Caserta
+
+- [Bonifica microspie](/indagini/bonifica-microspie/caserta)
+- [Indagini difensive](/indagini/indagini-difensive/caserta)
+- [Affidamento figli](/indagini/investigatore-per-affidamento-dei-figli/caserta)
+- [Concorrenza sleale](/indagini/investigatore-per-concorrenza-sleale/caserta)
+- [Controllo dipendenti](/indagini/investigatore-per-controllo-dipendenti/caserta)
+- [Indagini patrimoniali](/indagini/investigatore-per-indagini-patrimoniali/caserta)
+- [Infedeltà coniugale](/indagini/investigatore-per-infedelta-coniugale/caserta)
+- [Malattia e permessi 104](/indagini/investigatore-per-malattia-e-permessi-104/caserta)
+- [Rintraccio persone](/indagini/investigatore-per-rintraccio-persone-e-debitori/caserta)
+
+## Scegliere un investigatore a Caserta
+
+Cosa è lecito e cosa no è in [cosa può fare un investigatore](/guide/cosa-puo-fare-un-investigatore-privato); i prezzi di mercato in [quanto costa](/guide/quanto-costa-un-investigatore-privato).
+
+## Un investigatore a Caserta, senza cercarlo da solo
+
+Il contatto è gratuito e senza impegno: l’incarico, se decidi, lo firmi direttamente con l’istituto.
