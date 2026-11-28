@@ -243,7 +243,7 @@ s('investigatore-per-controllo-dipendenti', 'Investigatore privato per controlla
   {'Legittimo': 'per accertare illeciti o frodi, anche solo sospettati', 'Non legittimo': 'per verificare l’adempimento della prestazione (artt. 2-3 Statuto)', 'Riferimenti': 'Cass. ord. 2565/2025 e 3607/2025', 'Dove': 'luoghi pubblici'},
   [('Basta un sospetto per incaricare un investigatore?', 'Secondo la Cassazione (ordinanze 2565 e 3607 del 2025) è sufficiente il sospetto o l’ipotesi che illeciti siano in corso.'),
    ('Il dipendente in malattia può essere seguito?', 'Il controllo è ammesso per verificare comportamenti fraudolenti o incompatibili con la malattia; non per controllare la prestazione lavorativa.')],
-  ['statuto', 'edotto_lav', 'garante', 'prezzi'],
+  ['statuto', 'edotto_lav', 'cass17004', 'garante', 'prezzi'],
   '''
 # Investigatore privato per controllare i dipendenti: quando è legittimo
 
@@ -262,6 +262,7 @@ s('investigatore-per-controllo-dipendenti', 'Investigatore privato per controlla
 ## Come deve avvenire
 
 - **Luoghi pubblici**: nel caso dell’ordinanza 3607/2025 la Cassazione ha escluso violazioni della privacy proprio perché il monitoraggio era avvenuto in luoghi pubblici.
+- **Fatti, non prestazione**: con l’ordinanza 17004 del 20 giugno 2024 la Cassazione ha precisato che anche il semplice inadempimento della prestazione resta fuori dal controllo dell’agenzia: lo verifica il datore con la propria organizzazione.
 - **Incarico scritto** con lo scopo e i fatti che lo giustificano.
 - **Relazione** con date, orari e foto, da usare nel procedimento disciplinare.
 
@@ -588,6 +589,115 @@ s('verifiche-su-soci-e-aziende', 'Verifiche su soci, clienti e aziende: informaz
 ## I limiti
 
 Le informazioni devono essere lecite e pertinenti allo scopo (GDPR): niente dati sanitari, giudiziari ottenuti illecitamente o accessi a banche dati riservate.
+''')
+
+g('registrare-una-conversazione-e-legale', 'Registrare una conversazione di nascosto è legale? Le regole e le prove',
+  'Chi partecipa a una conversazione può registrarla anche senza avvisare gli altri: non è un’intercettazione (Cassazione, Sezioni Unite, 36747/2003). È reato invece registrare conversazioni a cui non si partecipa o riprendere la vita privata altrui in casa (artt. 615-bis e 617 c.p.). Diffondere la registrazione ha altri limiti.',
+  'legge', 'Registrare una conversazione',
+  {'Se partecipi': 'puoi registrare anche senza avvisare', 'Se non partecipi': 'è intercettazione illecita (art. 617 c.p.)', 'Nelle abitazioni altrui': 'interferenze illecite nella vita privata (art. 615-bis c.p.)', 'Riferimento': 'Cass. Sezioni Unite 36747/2003'},
+  [('Posso registrare una telefonata con il mio ex senza dirglielo?', 'Sì, se partecipi alla conversazione: secondo le Sezioni Unite (36747/2003) non è un’intercettazione. La registrazione si può consegnare all’avvocato per farla valere in giudizio.'),
+   ('Posso lasciare il telefono acceso in una stanza per registrare gli altri?', 'No: se non partecipi alla conversazione è un’intercettazione, che il codice penale punisce (art. 617). In casa altrui è anche interferenza illecita nella vita privata (art. 615-bis).'),
+   ('Posso pubblicare la registrazione?', 'Usarla per difendere un diritto in giudizio è una cosa; diffonderla è un’altra e può violare la privacy. Prima chiedi all’avvocato.')],
+  ['su36747', 'cp617b', 'cp617', 'cp615bis', 'garante'],
+  '''
+# Registrare una conversazione di nascosto è legale? Le regole e le prove
+
+**È una delle domande più frequenti di chi pensa di rivolgersi a un investigatore. La risposta dipende da una cosa sola: se partecipi alla conversazione oppure no. Con la sentenza 36747 del 2003 le Sezioni Unite della Cassazione hanno stabilito che la registrazione fatta da uno degli interlocutori non è un’intercettazione, anche se gli altri non lo sanno.**
+
+## Cosa puoi fare e cosa no
+
+| Situazione | È lecito? |
+|---|---|
+| Registri una telefonata o un incontro a cui partecipi | sì |
+| Registri una riunione di lavoro in cui sei presente | sì, ma attenzione a come la usi |
+| Lasci un registratore acceso dove non sei | no, è intercettazione (art. 617 c.p.) |
+| Nascondi microfoni o telecamere in casa altrui | no, è interferenza illecita (art. 615-bis c.p.) |
+| Entri nel telefono di un altro per leggere i messaggi | no, è accesso abusivo (art. 615-ter c.p.) |
+
+## E l’investigatore?
+
+Anche l’investigatore privato **non può intercettare**: la licenza non gli dà nessun potere in più su conversazioni e comunicazioni altrui. Può osservare e documentare in luoghi pubblici, e farlo in modo che le prove reggano in giudizio. Chi propone intercettazioni o microspie sta proponendo un reato.
+
+## Come usare una registrazione
+
+Conserva il **file originale**, senza tagli o modifiche, con data e dispositivo. Consegnalo all’avvocato: è lui a valutare se e come produrlo. Diffonderla, per esempio sui social, è un’altra cosa e può esporti a responsabilità per violazione della privacy.
+''')
+
+g('indagini-online-cosa-e-lecito', 'Indagini online e social: cosa è lecito cercare su una persona',
+  'Le informazioni che una persona pubblica liberamente online si possono consultare. Entrare in account altrui è accesso abusivo (art. 615-ter c.p.), creare un profilo falso per ingannare qualcuno può essere sostituzione di persona (art. 494 c.p.), e raccogliere dati personali senza una finalità lecita viola il GDPR.',
+  'legge', 'Indagini online',
+  {'Lecito': 'consultare contenuti pubblici, registri pubblici, notizie', 'Reato': 'accedere ad account altrui (art. 615-ter c.p.)', 'Profili falsi': 'possibile sostituzione di persona (art. 494 c.p.)', 'Dati personali': 'solo per finalità lecite e pertinenti (GDPR)'},
+  [('Un investigatore può accedere ai profili privati di una persona?', 'No. Può consultare solo quello che è pubblico. Entrare in un account con credenziali altrui o aggirando le protezioni è accesso abusivo a un sistema informatico.'),
+   ('Le foto pubblicate su Instagram valgono come prova?', 'Possono essere utili, se raccolte correttamente: data, link, autore. L’investigatore le documenta in modo che l’avvocato possa produrle; la valutazione spetta al giudice.'),
+   ('Posso chiedere a un investigatore di scoprire chi c’è dietro un profilo falso?', 'Può raccogliere elementi leciti; per identificare l’utente di solito servono una denuncia e le richieste dell’autorità giudiziaria alla piattaforma.')],
+  ['cp615ter', 'cp494', 'gdpr', 'garante'],
+  '''
+# Indagini online e social: cosa è lecito cercare su una persona
+
+**Molte indagini oggi partono da internet: profili social, siti, annunci, registri pubblici. Una parte di questo lavoro è lecita e utile; un’altra parte è reato, anche se tecnicamente facile. La linea passa tra ciò che una persona ha reso pubblico e ciò che ha protetto.**
+
+## Cosa si può fare
+
+- Consultare **contenuti pubblici**: post, foto, commenti visibili a tutti.
+- Consultare **registri pubblici**: Camera di Commercio, catasto e conservatoria, albi professionali.
+- Cercare **notizie** e pubblicazioni.
+- Documentare quanto trovato con data, indirizzo della pagina e acquisizione completa.
+
+## Cosa non si può fare
+
+| Condotta | Norma |
+|---|---|
+| Accedere a un account con password altrui o aggirando protezioni | art. 615-ter c.p., accesso abusivo |
+| Creare un profilo fingendosi un’altra persona per ottenere informazioni | art. 494 c.p., sostituzione di persona |
+| Installare app spia sul telefono di qualcuno | artt. 615-ter e 617-bis c.p. |
+| Raccogliere e conservare dati senza una finalità lecita | GDPR |
+
+## Il valore delle prove online
+
+Una schermata da sola si contesta facilmente. L’investigatore acquisisce le pagine in modo **verificabile**, con data e indirizzo, e le inserisce nella relazione. L’avvocato decide come usarle.
+
+## Quando serve l’autorità
+
+Per sapere chi c’è dietro un profilo anonimo, o per ottenere dati dalle piattaforme, serve quasi sempre una **denuncia**: le piattaforme rispondono alle richieste dell’autorità giudiziaria, non a quelle dei privati.
+''')
+
+g('investigatore-privato-e-forze-dell-ordine', 'Investigatore privato o forze dell’ordine: a chi rivolgersi e quando',
+  'L’investigatore privato raccoglie prove per un interesse privato, con licenza del Prefetto (art. 134 TULPS), ma non ha poteri di polizia: non perquisisce, non accede alle banche dati delle forze dell’ordine, non intercetta. Per un reato in corso o un pericolo si chiamano Polizia o Carabinieri.',
+  'generale', 'Investigatore o polizia',
+  {'Investigatore': 'prove per un interesse privato, con incarico scritto', 'Poteri di polizia': 'nessuno', 'Banche dati delle forze dell’ordine': 'non accessibili', 'Pericolo o reato in corso': '112'},
+  [('Posso rivolgermi a un investigatore invece di denunciare?', 'Le due cose non si escludono: l’investigatore può raccogliere elementi utili, ma la denuncia la ricevono Polizia, Carabinieri o Procura. Se c’è un pericolo, chiama subito il 112.'),
+   ('L’investigatore può fare indagini durante un processo penale?', 'Sì, se lo incarica l’avvocato della difesa: sono le indagini difensive previste dal codice di procedura penale (art. 327-bis).'),
+   ('L’investigatore può fermare qualcuno?', 'No: non ha poteri di polizia. Come qualsiasi cittadino può solo, nei casi di flagranza previsti dalla legge, intervenire nei limiti dell’arresto da parte dei privati.')],
+  ['tulps134', 'cpp327bis', 'garante'],
+  '''
+# Investigatore privato o forze dell’ordine: a chi rivolgersi e quando
+
+**Investigatore privato e forze dell’ordine non fanno lo stesso lavoro. Polizia e Carabinieri indagano sui reati per conto dello Stato, con poteri che nessun privato ha. L’investigatore, autorizzato dal Prefetto (art. 134 TULPS), raccoglie informazioni e prove per un interesse privato: tuo, della tua azienda o del tuo avvocato.**
+
+## Le differenze
+
+| | Forze dell’ordine | Investigatore privato |
+|---|---|---|
+| Per chi lavora | lo Stato, la Procura | un cliente, con incarico scritto |
+| Poteri | perquisizioni, sequestri, intercettazioni autorizzate | nessuno |
+| Banche dati riservate | sì | no |
+| Costo | nessuno | a preventivo |
+| Quando | reati, pericolo | prove per cause civili, lavoro, famiglia, difesa |
+
+## Quando chiamare il 112
+
+Se c’è un **pericolo** per te o per altri, un reato in corso, una persona scomparsa: non serve un investigatore, serve il 112. La denuncia di un reato si presenta a Polizia, Carabinieri o in Procura.
+
+## Quando serve l’investigatore
+
+- Per raccogliere prove in una **causa civile**: separazione, affidamento, assegno.
+- Per accertare **illeciti di dipendenti** o concorrenti.
+- Per **rintracciare** un debitore o verificare un’azienda.
+- Per le **indagini difensive** in un processo penale, su incarico dell’avvocato.
+
+## Insieme
+
+Spesso le due strade si incrociano: l’investigatore documenta, l’avvocato valuta e, se ci sono reati, presenta la denuncia con gli elementi raccolti.
 ''')
 
 if __name__ == '__main__':

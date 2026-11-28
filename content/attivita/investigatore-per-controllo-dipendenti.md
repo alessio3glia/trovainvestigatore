@@ -18,6 +18,8 @@ fonti:
   url: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-05-20;300
 - nome: Edotto, Cassazione ordinanze 2565 e 3607 del 2025 sui controlli investigativi sul lavoro
   url: https://edotto.com/articolo/controlli-investigativi-sul-lavoro-la-cassazione-chiarisce-quando-sono-legittimi
+- nome: 'Edotto, Cassazione ord. n. 17004 del 20 giugno 2024: agenzie investigative e controllo del lavoratore'
+  url: https://edotto.com/articolo/no-a-agenzie-investigative-per-controllare-ladempimento-del-lavoratore
 - nome: Garante privacy, regole deontologiche per investigazioni difensive o per far valere un diritto in sede giudiziaria (provv. 512/2018)
   url: https://garanteprivacy.it/garante/doc.jsp?ID=9069653
 - nome: BusinessOnline, quanto costa un investigatore privato (aggiornato 10/08/2025)
@@ -46,6 +48,7 @@ aggiornato: '2026-11-28'
 ## Come deve avvenire
 
 - **Luoghi pubblici**: nel caso dell’ordinanza 3607/2025 la Cassazione ha escluso violazioni della privacy proprio perché il monitoraggio era avvenuto in luoghi pubblici.
+- **Fatti, non prestazione**: con l’ordinanza 17004 del 20 giugno 2024 la Cassazione ha precisato che anche il semplice inadempimento della prestazione resta fuori dal controllo dell’agenzia: lo verifica il datore con la propria organizzazione.
 - **Incarico scritto** con lo scopo e i fatti che lo giustificano.
 - **Relazione** con date, orari e foto, da usare nel procedimento disciplinare.
 
