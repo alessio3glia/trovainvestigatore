@@ -1,14 +1,14 @@
 import type { Metadata, Viewport } from 'next'
 import Script from 'next/script'
-import { Hanken_Grotesk, Libre_Caslon_Text } from 'next/font/google'
+import { Figtree, Newsreader } from 'next/font/google'
 import { SITO_CONFIG as C, URL_SITO } from '@/sito.config'
 import './globals.css'
 import Rivela from '@/components/Rivela'
 
 // Caratteri scaricati al momento della build e serviti dal sito (nessuna richiesta a Google dal browser).
-// Libre Caslon per i titoli (il carattere degli atti e dei codici), Hanken Grotesk per il testo.
-const testo = Hanken_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
-const titoli = Libre_Caslon_Text({ subsets: ['latin'], weight: ['400', '700'], style: ['normal', 'italic'], display: 'swap', variable: '--f-titoli' })
+// Newsreader per i titoli (un serif da atti e verbali), Figtree per il testo.
+const testo = Figtree({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
+const titoli = Newsreader({ subsets: ['latin'], weight: ['400', '600', '700'], style: ['normal', 'italic'], display: 'swap', variable: '--f-titoli' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(URL_SITO),
