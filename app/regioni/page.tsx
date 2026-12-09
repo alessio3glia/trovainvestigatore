@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Cornice from '@/components/Cornice'
 import { tutti } from '@/lib/contenuti'
 import { paginaElenco } from '@/lib/html'
+import { FOTO, conFoto } from '@/lib/foto'
 import { descrizione, titolo } from '@/lib/seo'
 
 export const revalidate = 3600
@@ -15,13 +16,13 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <Cornice
-      html={paginaElenco({
+      html={conFoto(paginaElenco({
         eyb: 'Regioni',
         titolo: 'Investigatori privati, regione per regione',
         sotto: 'La legge è nazionale, ma la licenza la rilascia la Prefettura della provincia. Per ogni regione: le Prefetture competenti, i numeri del settore dove pubblicati e le città.',
         voci: tutti('regione'),
         percorso: [{ nome: 'Regioni' }],
-      })}
+      }), FOTO.palazzo)}
     />
   )
 }

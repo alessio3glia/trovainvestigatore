@@ -1,21 +1,30 @@
 import Link from "next/link";
 import Cornice, { Richiesta } from "@/components/Cornice";
 import Icona from "@/components/Icona";
+import Lente3D from "@/components/Lente3D";
+import { FOTO, src, srcSet, type Foto } from "@/lib/foto";
 import { SITO_CONFIG as C } from "@/sito.config";
 import { ld, tutti } from "@/lib/contenuti";
 
 export const metadata = { alternates: { canonical: "/" } };
 export const revalidate = 3600;
 
-const VERIFICHE: { nome: string; riga: string; ico: string; href: string }[] = [
-  { nome: "Licenza del Prefetto", riga: "Senza, l’attività è vietata (art. 134 TULPS). Chiedi numero, data e Prefettura.", ico: "scudo", href: "/guide/licenza-investigatore-privato" },
-  { nome: "Cosa è lecito", riga: "Osservare e documentare in luoghi pubblici sì; intercettazioni e accessi ai telefoni no.", ico: "lente", href: "/guide/cosa-puo-fare-un-investigatore-privato" },
-  { nome: "Incarico scritto", riga: "Con lo scopo, i fatti e un termine, come chiedono le regole del Garante.", ico: "documento", href: "/guide/incarico-all-investigatore-e-privacy" },
-  { nome: "Preventivo", riga: "Di solito 50–90 € l’ora più IVA per agente: ore, agenti, spese, relazione.", ico: "euro", href: "/guide/quanto-costa-un-investigatore-privato" },
-  { nome: "Prove utilizzabili", riga: "La relazione è una prova che il giudice valuta con le altre (Cass. 4038/2024).", ico: "timbro", href: "/guide/relazione-investigativa-come-prova" },
+const VERIFICHE: { nome: string; riga: string; ico: string; href: string; foto: Foto }[] = [
+  { nome: "Licenza del Prefetto", riga: "Senza, l’attività è vietata (art. 134 TULPS). Chiedi numero, data e Prefettura.", ico: "scudo", href: "/guide/licenza-investigatore-privato", foto: FOTO.prefettura },
+  { nome: "Cosa è lecito", riga: "Osservare e documentare in luoghi pubblici sì; intercettazioni e accessi ai telefoni no.", ico: "lente", href: "/guide/cosa-puo-fare-un-investigatore-privato", foto: FOTO.sera },
+  { nome: "Incarico scritto", riga: "Con lo scopo, i fatti e un termine, come chiedono le regole del Garante.", ico: "documento", href: "/guide/incarico-all-investigatore-e-privacy", foto: FOTO.lente },
+  { nome: "Preventivo", riga: "Di solito 50–90 € l’ora più IVA per agente: ore, agenti, spese, relazione.", ico: "euro", href: "/guide/quanto-costa-un-investigatore-privato", foto: FOTO.portici },
+  { nome: "Prove utilizzabili", riga: "La relazione è una prova che il giudice valuta con le altre (Cass. 4038/2024).", ico: "timbro", href: "/guide/relazione-investigativa-come-prova", foto: FOTO.cassazione },
 ];
 
 const PRINCIPALI = ["roma", "milano", "napoli", "torino", "palermo", "genova", "bologna", "firenze", "bari", "catania", "venezia", "verona", "padova", "brescia", "trieste", "cagliari"];
+
+// Tre indagini in grande, con la foto: i dati vengono dalle loro pagine.
+const IN_GRANDE: { slug: string; foto: Foto }[] = [
+  { slug: "investigatore-per-infedelta-coniugale", foto: FOTO.notturno },
+  { slug: "investigatore-per-rintraccio-persone-e-debitori", foto: FOTO.vicolo },
+  { slug: "investigatore-per-indagini-patrimoniali", foto: FOTO.fascicolo },
+];
 
 const FAQ = [
   { d: "Chi può fare l’investigatore privato?", r: "Solo chi ha la licenza del Prefetto per le investigazioni private (art. 134 del TULPS). È personale e copre le attività indicate." },
@@ -28,11 +37,14 @@ export default function Home() {
   const indagini = tutti("attivita");
   const citta = tutti("luogo");
   const guide = tutti("guida");
+  const grandi = IN_GRANDE.map((g) => ({ ...g, x: indagini.find((x) => x.slug === g.slug) })).filter((g): g is typeof g & { x: NonNullable<typeof g.x> } => Boolean(g.x));
+  const nomiCitta = [...PRINCIPALI.map((s) => citta.find((c) => c.slug === s)?.luogo), ...citta.filter((c) => !PRINCIPALI.includes(c.slug)).map((c) => c.luogo)].filter((n): n is string => Boolean(n)).slice(0, 48);
   const faqLd = ld({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.d, acceptedAnswer: { "@type": "Answer", text: f.r } })) });
   return (
     <Cornice modulo={false}>
       <div dangerouslySetInnerHTML={{ __html: faqLd }} />
       <section className="ap-apertura">
+        <img className="apertura-foto" data-parallax="0.1" src={src(FOTO.palazzo)} srcSet={srcSet(FOTO.palazzo)} sizes="100vw" alt="" fetchPriority="high" style={{ objectPosition: FOTO.palazzo.pos }} />
         <div className="w ap-griglia">
           <div className="ap-testo">
             <span className="occhiello">Solo istituti con licenza del Prefetto</span>
@@ -59,6 +71,8 @@ export default function Home() {
               </li>
             </ul>
           </div>
+          <div className="ap-visivo" data-tilt="6">
+          <Lente3D size={170} />
           <div className="checklist" aria-label="Prima di dare l’incarico">
             <div className="checklist-testa">
               <b>Prima di dare l’incarico</b>
@@ -81,8 +95,55 @@ export default function Home() {
               </span>
             </p>
           </div>
+          </div>
         </div>
       </section>
+
+      {grandi.length === 3 && (
+        <section className="indagini-grandi" aria-labelledby="grandi-titolo">
+          <div className="w">
+            <div className="testa testa-split">
+              <div>
+                <span className="occhiello">Le indagini più richieste</span>
+                <h2 id="grandi-titolo">Cosa documenta, e con quali limiti.</h2>
+              </div>
+              <p>Dalle schede di ogni indagine: cosa può documentare l’investigatore, con quali fonti e dove si ferma la legge.</p>
+            </div>
+            <div className="grandi-griglia">
+              {grandi.map(({ x, foto }, i) => (
+                <Link href={x.url} className="indagine-tile rv" data-tilt="7" key={x.url} style={{ ["--d" as string]: i }}>
+                  <img src={src(foto)} srcSet={srcSet(foto)} sizes="(max-width: 900px) 100vw, 480px" alt={foto.alt} loading="lazy" style={{ objectPosition: foto.pos }} />
+                  <span className="tile-testo">
+                    <span className="ico"><Icona n={x.icona ?? "lente"} /></span>
+                    <h3>{x.breve}</h3>
+                    <dl>
+                      {x.dati.slice(0, 2).map(([k, v]) => (
+                        <div key={k}><dt>{k}</dt><dd>{v}</dd></div>
+                      ))}
+                    </dl>
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {nomiCitta.length > 8 && (
+        <section className="nastro" aria-label="Alcune delle città con le nostre pagine">
+          <div className="nastro-scorre">
+            {[0, 1].map((k) => (
+              <ul key={k} aria-hidden={k === 1 ? true : undefined}>
+                {nomiCitta.map((n) => (
+                  <li key={n}>
+                    <Icona n="pin" size={16} /> {n}
+                  </li>
+                ))}
+              </ul>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="sezione" id="indagini">
         <div className="w">
@@ -116,15 +177,18 @@ export default function Home() {
             </div>
             <p>Una prova raccolta male danneggia proprio chi l’ha chiesta. Ecco cosa controllare.</p>
           </div>
-          <div className="ademp-griglia">
+          <div className="verifiche-griglia">
             {VERIFICHE.map((x, i) => (
-              <Link href={x.href} className="ademp rv" key={x.nome} style={{ ["--d" as string]: i % 4 }}>
-                <span className="ademp-testa">
+              <Link href={x.href} className={`ademp verifica-foto rv${i === 0 ? " principale" : ""}`} key={x.nome} style={{ ["--d" as string]: i % 4 }}>
+                <span className="carta-img">
+                  <img src={src(x.foto)} srcSet={srcSet(x.foto)} sizes={i === 0 ? "(max-width: 900px) 100vw, 420px" : "(max-width: 600px) 100vw, 400px"} alt={i === 0 ? "" : x.foto.alt} loading="lazy" style={{ objectPosition: x.foto.pos }} />
                   <span className="ico"><Icona n={x.ico} /></span>
-                  <span className="ademp-num">{String(i + 1).padStart(2, "0")}</span>
                 </span>
-                <h3>{x.nome}</h3>
-                <p>{x.riga}</p>
+                <span className="carta-corpo">
+                  <span className="ademp-num">{String(i + 1).padStart(2, "0")}</span>
+                  <h3>{x.nome}</h3>
+                  <p>{x.riga}</p>
+                </span>
               </Link>
             ))}
           </div>

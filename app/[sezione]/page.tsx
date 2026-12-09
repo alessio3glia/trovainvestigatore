@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import Cornice from '@/components/Cornice'
+import { FOTO, conFoto } from '@/lib/foto'
 import { SITO_CONFIG as C } from '@/sito.config'
 import { trova, tutti } from '@/lib/contenuti'
 import { paginaElenco, paginaServizio } from '@/lib/html'
@@ -26,7 +27,7 @@ export default async function Page({ params }: { params: Promise<{ sezione: stri
   if (sezione === C.luoghi.base) {
     const voci = tutti('luogo')
     if (!voci.length) notFound()
-    return <Cornice html={paginaElenco({ eyb: C.nome, titolo: C.luoghi.titoloElenco, sotto: 'Le regole sono nazionali, ma la licenza la rilascia la Prefettura della provincia. Scegli la tua città.', voci, percorso: [{ nome: 'Città' }] })} />
+    return <Cornice html={conFoto(paginaElenco({ eyb: C.nome, titolo: C.luoghi.titoloElenco, sotto: 'Le regole sono nazionali, ma la licenza la rilascia la Prefettura della provincia. Scegli la tua città.', voci, percorso: [{ nome: 'Città' }] }), FOTO.vicolo)} />
   }
   const p = trova('pagina', sezione)
   if (!p || p.slug === 'home') notFound()

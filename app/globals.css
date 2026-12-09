@@ -608,3 +608,110 @@ body { background: #fff; }
 .campo-sel input:focus-visible { outline: 3px solid var(--c-blu); outline-offset: 2px; }
 .attivita-chip .chip-tutte { background: var(--c-ink); color: #fff; border-color: var(--c-ink); }
 .citta-tutte { margin-top: 16px; }
+
+/* ---------- identità: marchio, foto ---------- */
+.marchio-forma { display: inline-flex; align-items: center; gap: 11px; }
+.marchio-forma .segno { flex-shrink: 0; border-radius: 13px; box-shadow: 0 6px 16px -8px rgba(20, 32, 43, .6); }
+.marchio-parole { display: grid; line-height: 1; }
+.marchio-parole .m1 { font-size: 12.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--c-blu); }
+.marchio-parole .m2 { font-size: 21px; font-weight: 800; letter-spacing: -0.03em; color: var(--c-ink); margin-top: 2px; }
+.marchio-forma.chiaro .m1 { color: var(--c-acc); }
+.marchio-forma.chiaro .m2 { color: #fff; }
+.marchio-forma.chiaro .segno { box-shadow: none; outline: 1px solid rgba(255, 255, 255, .14); }
+.piede .crediti { margin-top: 40px; font-size: 12.5px; color: rgba(243, 246, 247, .5); max-width: none; }
+.piede .crediti a { color: inherit; text-decoration: underline; text-decoration-color: rgba(243, 246, 247, .25); }
+@media (max-width: 380px) { .marchio-parole .m2 { font-size: 19px; } }
+
+/* apertura: il portico si vede a destra, il chiaro del sito resta dietro al testo */
+.ap-apertura { isolation: isolate; }
+.ap-apertura > .apertura-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; will-change: transform; transform: scale(1.12); transform-origin: 50% 40%; }
+.ap-apertura::before { z-index: -1; background: linear-gradient(90deg, rgba(251, 250, 247, .97) 0%, rgba(251, 250, 247, .93) 36%, rgba(251, 250, 247, .45) 56%, rgba(251, 250, 247, .08) 76%, rgba(251, 250, 247, 0) 100%); mask-image: none; background-size: auto; }
+.ap-griglia { z-index: 1; }
+@media (max-width: 880px) {
+  .ap-apertura::before { background: linear-gradient(180deg, rgba(251, 250, 247, .97) 0%, rgba(251, 250, 247, .92) 52%, rgba(251, 250, 247, .25) 78%, rgba(251, 250, 247, .1) 100%); }
+}
+.ap-visivo { position: relative; transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transform-style: preserve-3d; transition: transform .5s cubic-bezier(.2, .7, .2, 1); }
+.ap-visivo.inclinato { transition: transform .08s linear; }
+.ap-visivo .checklist { background: rgba(255, 255, 255, .9); backdrop-filter: blur(14px) saturate(1.3); border-color: rgba(255, 255, 255, .8); }
+.lente3d { position: absolute; z-index: 3; right: -58px; top: -132px; filter: drop-shadow(0 22px 24px rgba(20, 32, 43, .35)); pointer-events: none; transform: translateZ(60px); }
+.lente3d svg { width: 100%; height: 100%; overflow: visible; }
+.l3-lente { transform-origin: 82px 82px; animation: lente 9s ease-in-out infinite alternate; }
+.l3-riflesso { animation: riflesso 9s ease-in-out infinite alternate; }
+.l3-ombra { transform-origin: 104px 188px; animation: ombra 9s ease-in-out infinite alternate; }
+@keyframes lente { from { transform: rotate(-5deg) translateY(0); } to { transform: rotate(6deg) translateY(-6px); } }
+@keyframes riflesso { from { opacity: .55; } to { opacity: .3; } }
+@keyframes ombra { from { transform: scaleX(1); } to { transform: scaleX(.88); opacity: .8; } }
+@media (max-width: 880px) { .ap-visivo { margin-top: 56px; } .lente3d { width: 116px !important; height: 116px !important; top: -88px; right: -4px; } }
+
+/* tre indagini in grande, con la foto */
+.indagini-grandi { padding: clamp(72px, 9vw, 112px) 0 0; }
+.grandi-griglia { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr); gap: 20px; }
+.indagine-tile { position: relative; display: block; min-height: 480px; border-radius: var(--r-l); overflow: hidden; isolation: isolate; box-shadow: var(--ombra); text-decoration: none; transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .5s cubic-bezier(.2, .7, .2, 1), box-shadow .3s ease; }
+.indagine-tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s ease; }
+.indagine-tile::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(20, 32, 43, 0) 30%, rgba(20, 32, 43, .7) 60%, rgba(20, 32, 43, .94) 100%); }
+.indagine-tile::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none; background: radial-gradient(600px circle at var(--lx, 50%) var(--ly, 0%), rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 45%); opacity: 0; transition: opacity .3s ease; }
+.indagine-tile.inclinato { transition: transform .08s linear; box-shadow: var(--ombra-forte); }
+.indagine-tile.inclinato::before { opacity: 1; }
+.indagine-tile:hover img { transform: scale(1.04); }
+.tile-testo { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; display: grid; gap: 12px; padding: 26px; color: rgba(243, 246, 247, .86); }
+.indagine-tile h3 { color: #fff; font-size: 25px; }
+.indagine-tile dl { margin: 0; display: grid; gap: 8px; font-size: 15px; }
+.indagine-tile dl div { display: grid; gap: 1px; }
+.indagine-tile dt { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--c-acc); }
+.indagine-tile dd { margin: 0; }
+@media (max-width: 900px) { .grandi-griglia { grid-template-columns: minmax(0, 1fr); } .indagine-tile { min-height: 400px; } }
+
+/* nastro delle città */
+.nastro { margin-top: clamp(56px, 7vw, 88px); padding: 22px 0; background: linear-gradient(90deg, #0d161e, var(--c-mare-2) 50%, #0d161e); color: rgba(243, 246, 247, .86); overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.nastro-scorre { display: flex; width: max-content; animation: nastro 90s linear infinite; }
+.nastro:hover .nastro-scorre { animation-play-state: paused; }
+.nastro ul { display: flex; gap: 38px; margin: 0; padding: 0 19px; list-style: none; }
+.nastro li { display: inline-flex; align-items: center; gap: 9px; white-space: nowrap; font-weight: 700; font-size: 18px; letter-spacing: -0.01em; }
+.nastro li svg { color: var(--c-acc); }
+@keyframes nastro { to { transform: translateX(-50%); } }
+
+/* cinque verifiche: la licenza in grande, tutte con la foto */
+.verifiche-griglia { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.verifica-foto { padding: 0; gap: 0; overflow: hidden; align-content: stretch; grid-template-rows: auto 1fr; }
+.verifica-foto .carta-img { position: relative; display: block; aspect-ratio: 16 / 9; background: var(--c-cielo); }
+.verifica-foto .carta-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.verifica-foto:hover .carta-img img { transform: scale(1.04); }
+.verifica-foto .carta-img .ico { position: absolute; left: 20px; bottom: -22px; }
+.verifica-foto .carta-corpo { position: relative; display: grid; align-content: start; gap: 8px; padding: 34px 22px 24px; }
+.verifica-foto .ademp-num { position: absolute; right: 20px; top: 14px; }
+.verifica-foto.principale { position: relative; isolation: isolate; grid-template-rows: none; align-content: end; min-height: 420px; border: 0; }
+.verifica-foto.principale .carta-img { position: absolute; inset: 0; aspect-ratio: auto; z-index: -2; }
+.verifica-foto.principale::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(20, 32, 43, .05) 0%, rgba(20, 32, 43, .5) 45%, rgba(20, 32, 43, .95) 100%); }
+.verifica-foto.principale .carta-img .ico { display: none; }
+.verifica-foto.principale .carta-corpo { padding: 28px; color: rgba(243, 246, 247, .86); }
+.verifica-foto.principale h3 { color: #fff; font-size: 26px; }
+.verifica-foto.principale p { font-size: 16px; }
+.verifica-foto.principale .ademp-num { position: static; color: var(--c-acc); font-size: 34px; }
+@media (min-width: 901px) { .verifica-foto.principale { grid-row: span 2; } }
+@media (max-width: 900px) { .verifiche-griglia { grid-template-columns: repeat(2, minmax(0, 1fr)); } .verifica-foto.principale { grid-column: 1 / -1; min-height: 340px; } }
+@media (max-width: 600px) { .verifiche-griglia { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- finitura: icone in rilievo ---------- */
+.ico { background: linear-gradient(150deg, #ffffff 0%, #eaf3f6 55%, #d3e5ec 100%); border: 1px solid rgba(255, 255, 255, .9); box-shadow: inset 0 1px 0 #fff, inset 0 -2px 4px rgba(30, 90, 115, .08), 0 10px 20px -10px rgba(30, 90, 115, .5), 0 2px 4px rgba(20, 32, 43, .06); color: var(--c-blu); }
+.ademp .ico { background: linear-gradient(150deg, #ffffff 0%, #eaf3f6 55%, #d3e5ec 100%); }
+.ico svg { filter: drop-shadow(0 1px 0 rgba(255, 255, 255, .8)); }
+.pannello-blu .ico, .contatto-riga .ico, .indagine-tile .ico { background: linear-gradient(150deg, rgba(255, 255, 255, .24), rgba(255, 255, 255, .06)); border-color: rgba(255, 255, 255, .28); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 10px 24px -12px rgba(0, 0, 0, .5); color: #fff; backdrop-filter: blur(6px); }
+.pannello-blu .ico svg, .contatto-riga .ico svg, .indagine-tile .ico svg { filter: none; }
+
+/* intestazioni delle pagine del menu con la foto dietro */
+.testa-pagina-pannello.con-foto { position: relative; overflow: hidden; isolation: isolate; border-color: transparent; color: rgba(243, 246, 247, .86); }
+.con-foto > * { position: relative; z-index: 2; }
+.con-foto > .testa-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.con-foto::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(95deg, rgba(13, 22, 30, .95) 0%, rgba(20, 32, 43, .86) 42%, rgba(20, 32, 43, .4) 78%, rgba(20, 32, 43, .2) 100%); }
+.con-foto h1, .con-foto h2 { color: #fff; }
+.con-foto .lead, .con-foto p { color: rgba(243, 246, 247, .86); }
+.con-foto .percorso, .con-foto .percorso span { color: rgba(243, 246, 247, .62); }
+.con-foto .percorso a, .con-foto .occhiello { color: var(--c-acc); }
+@media (max-width: 880px) { .con-foto::before { background: linear-gradient(180deg, rgba(13, 22, 30, .9), rgba(20, 32, 43, .78)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .nastro-scorre, .l3-lente, .l3-riflesso, .l3-ombra { animation: none; }
+  .ap-visivo, .indagine-tile { transform: none !important; }
+  .ap-apertura > .apertura-foto { transform: none !important; }
+  .indagine-tile img, .verifica-foto .carta-img img { transition: none; }
+}

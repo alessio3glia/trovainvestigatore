@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Cornice from '@/components/Cornice'
+import { FOTO, src, srcSet } from '@/lib/foto'
 import Icona from '@/components/Icona'
 import { tutti } from '@/lib/contenuti'
 import { CATEGORIE } from '@/lib/html'
@@ -22,7 +23,8 @@ export default function Page() {
     <Cornice>
       <div className="testa-pagina">
         <div className="w">
-          <div className="testa-pagina-pannello">
+          <div className="testa-pagina-pannello con-foto">
+            <img className="testa-foto" src={src(FOTO.notturno)} srcSet={srcSet(FOTO.notturno)} sizes="100vw" alt="" fetchPriority="high" style={{ objectPosition: '50% 55%' }} />
             <nav className="percorso" aria-label="Percorso">
               <Link href="/">Home</Link>
               <span>/</span>

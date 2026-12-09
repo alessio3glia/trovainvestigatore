@@ -4,6 +4,8 @@ import { tutti } from '@/lib/contenuti'
 import Icona from './Icona'
 import Modulo from './Modulo'
 import MenuMobile from './MenuMobile'
+import Marchio from './Marchio'
+import { Crediti } from '@/lib/foto'
 
 // La richiesta di preventivo: usata in fondo alle pagine e nella home.
 export function Richiesta({ titolo }: { titolo?: string }) {
@@ -60,10 +62,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
       <header className="testata">
         <div className="w">
           <Link href="/" className="marchio" aria-label={`${C.nome}, pagina iniziale`}>
-            <span className="marchio-segno">
-              <Icona n="lente" size={20} />
-            </span>
-            {C.nome}
+            <Marchio />
           </Link>
           <nav aria-label="Menu principale" className="menu">
             <Link href="/indagini">Indagini</Link>
@@ -97,10 +96,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
           <div className="piede-griglia">
             <div>
               <Link href="/" className="marchio">
-                <span className="marchio-segno">
-                  <Icona n="lente" size={20} />
-                </span>
-                {C.nome}
+                <Marchio chiaro />
               </Link>
               <p>{C.descrizione}</p>
             </div>
@@ -156,6 +152,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               </ul>
             </div>
           </div>
+          <Crediti />
           <div className="piede-legale">
             <span>
               {o.ragioneSociale}
