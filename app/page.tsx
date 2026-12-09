@@ -1,18 +1,20 @@
 import Link from "next/link";
 import Cornice, { Richiesta } from "@/components/Cornice";
 import Icona from "@/components/Icona";
+import Foto from "@/components/Foto";
 import { SITO_CONFIG as C } from "@/sito.config";
 import { ld, tutti } from "@/lib/contenuti";
+import { FOTO } from "@/lib/foto";
 
 export const metadata = { alternates: { canonical: "/" } };
 export const revalidate = 3600;
 
-const VERIFICHE: { nome: string; riga: string; ico: string; href: string }[] = [
-  { nome: "Licenza del Prefetto", riga: "Senza, l’attività è vietata (art. 134 TULPS). Chiedi numero, data e Prefettura.", ico: "scudo", href: "/guide/licenza-investigatore-privato" },
-  { nome: "Cosa è lecito", riga: "Osservare e documentare in luoghi pubblici sì; intercettazioni e accessi ai telefoni no.", ico: "lente", href: "/guide/cosa-puo-fare-un-investigatore-privato" },
-  { nome: "Incarico scritto", riga: "Con lo scopo, i fatti e un termine, come chiedono le regole del Garante.", ico: "documento", href: "/guide/incarico-all-investigatore-e-privacy" },
-  { nome: "Preventivo", riga: "Di solito 50–90 € l’ora più IVA per agente: ore, agenti, spese, relazione.", ico: "euro", href: "/guide/quanto-costa-un-investigatore-privato" },
-  { nome: "Prove utilizzabili", riga: "La relazione è una prova che il giudice valuta con le altre (Cass. 4038/2024).", ico: "timbro", href: "/guide/relazione-investigativa-come-prova" },
+const VERIFICHE: { nome: string; riga: string; href: string }[] = [
+  { nome: "Licenza del Prefetto", riga: "Senza, l’attività è vietata (art. 134 TULPS). Chiedi numero, data e Prefettura.", href: "/guide/licenza-investigatore-privato" },
+  { nome: "Cosa è lecito", riga: "Osservare e documentare in luoghi pubblici sì; intercettazioni e accessi ai telefoni no.", href: "/guide/cosa-puo-fare-un-investigatore-privato" },
+  { nome: "Incarico scritto", riga: "Con lo scopo, i fatti e un termine, come chiedono le regole del Garante.", href: "/guide/incarico-all-investigatore-e-privacy" },
+  { nome: "Preventivo", riga: "Di solito 50–90 € l’ora più IVA per agente: ore, agenti, spese, relazione.", href: "/guide/quanto-costa-un-investigatore-privato" },
+  { nome: "Prove utilizzabili", riga: "La relazione è una prova che il giudice valuta con le altre (Cass. 4038/2024).", href: "/guide/relazione-investigativa-come-prova" },
 ];
 
 const PRINCIPALI = ["roma", "milano", "napoli", "torino", "palermo", "genova", "bologna", "firenze", "bari", "catania", "venezia", "verona", "padova", "brescia", "trieste", "cagliari"];
@@ -24,6 +26,14 @@ const FAQ = [
   { d: "Un investigatore può controllare il telefono di qualcuno?", r: "No: intercettazioni, accessi a telefoni, email o profili altrui sono vietati e possono costituire reato." },
 ];
 
+const GUIDE_PRIME = ["come-scegliere-un-investigatore-privato", "quanto-costa-un-investigatore-privato", "licenza-investigatore-privato", "cosa-puo-fare-un-investigatore-privato", "relazione-investigativa-come-prova"];
+
+// Le indagini divise per chi le chiede: privati da una parte, aziende e avvocati dall'altra.
+const GRUPPI = [
+  { titolo: "Per privati e famiglie", temi: ["famiglia", "persone"] },
+  { titolo: "Per aziende e studi legali", temi: ["lavoro", "legge", "tecnica"] },
+];
+
 export default function Home() {
   const indagini = tutti("attivita");
   const citta = tutti("luogo");
@@ -32,148 +42,197 @@ export default function Home() {
   return (
     <Cornice modulo={false}>
       <div dangerouslySetInnerHTML={{ __html: faqLd }} />
-      <section className="ap-apertura">
-        <div className="w ap-griglia">
-          <div className="ap-testo">
-            <span className="occhiello">Solo istituti con licenza del Prefetto</span>
-            <h1>
-              L’investigatore giusto,
-              <br />
-              <span className="verde">con la licenza giusta.</span>
-            </h1>
-            <p className="sotto">{C.sottotitolo}</p>
+
+      <section className="apertura" aria-labelledby="apertura-titolo">
+        <div className="w apertura-griglia">
+          <div className="apertura-testo">
+            <p className="apertura-nota">
+              <Icona n="scudo" size={18} /> Solo istituti con licenza del Prefetto
+            </p>
+            <h1 id="apertura-titolo">Un investigatore autorizzato, scelto con discrezione.</h1>
+            <p className="sotto">
+              Ci dici di che indagine hai bisogno e in che città. Selezioniamo gli istituti autorizzati più adatti al tuo caso e ti mettiamo in contatto, gratis e senza impegno.
+            </p>
             <div className="azioni">
               <a href="#preventivo" className="btn btn-pieno">
-                Trova un investigatore <Icona n="freccia" size={18} />
+                Richiedi un contatto riservato
               </a>
-              <Link href="/indagini" className="btn btn-contorno">
-                Tipi di indagine
+              <Link href="/indagini" className="btn btn-linea">
+                Vedi i tipi di indagine
               </Link>
             </div>
-            <ul className="ap-fiducia">
-              <li>
-                <Icona n="documento" size={18} /> Norme e sentenze citate
-              </li>
-              <li>
-                <Icona n="scudo" size={18} /> Nel modulo solo i tuoi dati
-              </li>
-            </ul>
           </div>
-          <div className="checklist" aria-label="Prima di dare l’incarico">
-            <div className="checklist-testa">
-              <b>Prima di dare l’incarico</b>
-              <span>{VERIFICHE.length} verifiche</span>
-            </div>
-            <ol className="passi-lista">
-              {VERIFICHE.map((x, i) => (
-                <li key={x.nome}>
-                  <Link href={x.href}>
-                    <span className="num">{i + 1}</span>
-                    <span className="nome">{x.nome}</span>
-                  </Link>
+          <div className="apertura-foto">
+            <Foto f={FOTO.notte} sizes="(max-width: 880px) 100vw, 40vw" prima className="foto" />
+            <ol className="pratica" aria-label="Come funziona">
+              <li className="pratica-testa">Come funziona</li>
+              {C.home.passi.map((p) => (
+                <li key={p.titolo}>
+                  <b>{p.titolo}</b>
+                  <span>{p.testo}</span>
                 </li>
               ))}
             </ol>
-            <p className="checklist-nota">
-              <Icona n="lampo" size={15} />
-              <span>
-                Chi promette tabulati o accessi a telefoni propone un reato: <Link href="/guide/cosa-puo-fare-un-investigatore-privato">i limiti</Link>.
-              </span>
-            </p>
           </div>
         </div>
       </section>
 
-      <section className="sezione" id="indagini">
+      <section className="registro" aria-label="Il settore in numeri">
         <div className="w">
-          <div className="testa testa-split">
-            <div>
-              <span className="occhiello">Per tipo di indagine</span>
-              <h2>Di cosa hai bisogno?</h2>
-            </div>
+          <dl className="registro-griglia">
+            {C.home.fatti.map((f) => (
+              <div key={f.valore}>
+                <dt>{f.valore}</dt>
+                <dd>{f.testo}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+
+      <section className="sezione" id="indagini" aria-labelledby="indagini-titolo">
+        <div className="w">
+          <div className="testa testa-larga">
+            <h2 id="indagini-titolo">Di che indagine hai bisogno?</h2>
             <p>Per ogni indagine: cosa può fare l’investigatore, cosa no, come si usano le prove e quanto costa.</p>
           </div>
-          <div className="ademp-griglia">
-            {indagini.map((x, i) => (
-              <Link href={x.url} className="ademp rv" key={x.url} style={{ ["--d" as string]: i % 4 }}>
-                <span className="ademp-testa">
-                  <span className="ico"><Icona n={x.icona ?? "lente"} /></span>
-                </span>
-                <h3>{x.breve}</h3>
-                <p>{x.dati[0]?.[1]}</p>
-              </Link>
+          <div className="indice">
+            {GRUPPI.map((g) => (
+              <div className="indice-gruppo" key={g.titolo}>
+                <h3>{g.titolo}</h3>
+                <ul>
+                  {indagini
+                    .filter((x) => g.temi.includes(x.tema))
+                    .map((x) => (
+                      <li key={x.url}>
+                        <Link href={x.url}>
+                          <span className="indice-nome">{x.breve}</span>
+                          <span className="indice-riga">{x.dati[0]?.[1]}</span>
+                          <Icona n="freccia" size={18} className="indice-vai" />
+                        </Link>
+                      </li>
+                    ))}
+                </ul>
+              </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="sezione sezione-cielo" id="verifiche">
-        <div className="w">
-          <div className="testa testa-split">
-            <div>
-              <span className="occhiello">Come scegliere</span>
-              <h2>Cinque verifiche prima di firmare.</h2>
-            </div>
-            <p>Una prova raccolta male danneggia proprio chi l’ha chiesta. Ecco cosa controllare.</p>
-          </div>
-          <div className="ademp-griglia">
-            {VERIFICHE.map((x, i) => (
-              <Link href={x.href} className="ademp rv" key={x.nome} style={{ ["--d" as string]: i % 4 }}>
-                <span className="ademp-testa">
-                  <span className="ico"><Icona n={x.ico} /></span>
-                  <span className="ademp-num">{String(i + 1).padStart(2, "0")}</span>
-                </span>
-                <h3>{x.nome}</h3>
-                <p>{x.riga}</p>
-              </Link>
-            ))}
-          </div>
+      <section className="riserbo" aria-labelledby="riserbo-titolo">
+        <div className="riserbo-foto">
+          <Foto f={FOTO.archivio} sizes="(max-width: 880px) 100vw, 50vw" />
+        </div>
+        <div className="riserbo-testo">
+          <h2 id="riserbo-titolo">Quello che ci racconti resta chiuso.</h2>
+          <p>
+            Chi cerca un investigatore spesso vive una situazione delicata: un sospetto in famiglia, un dipendente che non si presenta, un debitore sparito. Per questo ti chiediamo il minimo indispensabile.
+          </p>
+          <ul className="riserbo-punti">
+            <li>
+              <Icona n="lucchetto" />
+              <span>
+                <b>Solo i tuoi dati.</b> Nel modulo non scrivi nomi o recapiti della persona da controllare.
+              </span>
+            </li>
+            <li>
+              <Icona n="scudo" />
+              <span>
+                <b>Solo istituti autorizzati.</b> Con licenza del Prefetto verificata, adatti al tuo caso.
+              </span>
+            </li>
+            <li>
+              <Icona n="penna" />
+              <span>
+                <b>Decidi tu.</b> L’istituto ti spiega cosa si può fare e ti dà un preventivo; l’incarico lo firmi tu, per iscritto.
+              </span>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <section className="sezione" id="citta">
-        <div className="w">
-          <div className="testa testa-split">
-            <div>
-              <span className="occhiello">Città per città</span>
-              <h2>Investigatori nella tua città.</h2>
-            </div>
-            <p>Chi rilascia la licenza nella tua provincia e le pagine per ogni tipo di indagine.</p>
+      <section className="sezione" id="verifiche" aria-labelledby="verifiche-titolo">
+        <div className="w verifiche-griglia">
+          <div className="testa">
+            <h2 id="verifiche-titolo">Cinque verifiche prima di firmare.</h2>
+            <p>Una prova raccolta male danneggia proprio chi l’ha chiesta. Prima di dare l’incarico, controlla questi punti. Chi promette tabulati o accessi a telefoni propone un reato.</p>
           </div>
-          <div className="attivita-chip">
+          <ul className="controllo">
+            {VERIFICHE.map((x) => (
+              <li key={x.nome}>
+                <span className="casella" aria-hidden="true" />
+                <div>
+                  <h3>{x.nome}</h3>
+                  <p>{x.riga}</p>
+                  <Link href={x.href} className="collegamento">
+                    Leggi la guida<span className="visually-hidden">: {x.nome}</span>
+                  </Link>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="citta-banda" id="citta" aria-labelledby="citta-titolo">
+        <figure className="citta-foto">
+          <Foto f={FOTO.roma} sizes="100vw" />
+        </figure>
+        <div className="w citta-corpo">
+          <div className="testa">
+            <h2 id="citta-titolo">In tutta Italia, città per città.</h2>
+            <p>La legge è nazionale, ma la licenza la rilascia la Prefettura della provincia. Per ogni città: chi la rilascia e le pagine per ogni tipo di indagine.</p>
+          </div>
+          <ul className="citta-elenco">
             {PRINCIPALI.map((s) => citta.find((c) => c.slug === s))
               .filter((c): c is NonNullable<typeof c> => Boolean(c))
               .map((c) => (
-                <Link href={c.url} key={c.url}>{c.luogo}</Link>
+                <li key={c.url}>
+                  <Link href={c.url}>{c.luogo}</Link>
+                </li>
               ))}
-            <Link href={`/${C.luoghi.base}`} className="chip-tutte">
+          </ul>
+          <div className="testa-azioni">
+            <Link href={`/${C.luoghi.base}`} className="btn btn-linea">
               Tutte le {citta.length} città
             </Link>
-            <Link href="/regioni" className="chip-tutte">
+            <Link href="/regioni" className="btn btn-linea">
               Le 20 regioni
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="sezione sezione-cielo" id="guide">
+      <section className="sezione" id="guide" aria-labelledby="guide-titolo">
         <div className="w faq-griglia">
-          <div className="testa">
-            <span className="occhiello">Domande frequenti</span>
-            <h2>Prima di chiamare un investigatore.</h2>
-            <p>
-              Le guide complete: {guide.map((g, i) => (
-                <span key={g.url}>{i ? ", " : ""}<Link href={g.url}>{g.breve}</Link></span>
-              ))}.
-            </p>
+          <div>
+            <h2 id="guide-titolo">Prima di chiamare un investigatore.</h2>
+            <p className="guide-testo">Le guide si basano su norme, sentenze e fonti ufficiali. Da dove cominciare:</p>
+            <ul className="guide-elenco">
+              {GUIDE_PRIME.map((s) => guide.find((g) => g.slug === s))
+                .filter((g): g is NonNullable<typeof g> => Boolean(g))
+                .map((g) => (
+                  <li key={g.url}>
+                    <Link href={g.url}>{g.titolo.split(/[:?]/)[0]}</Link>
+                  </li>
+                ))}
+            </ul>
+            <Link href="/guide" className="guide-tutte">
+              Tutte le {guide.length} guide
+            </Link>
           </div>
-          <div className="faq-lista">
-            {FAQ.map((f) => (
-              <details key={f.d}>
-                <summary>{f.d}</summary>
-                <p>{f.r}</p>
-              </details>
-            ))}
+          <div>
+            <figure className="guide-foto">
+              <Foto f={FOTO.cassazione} sizes="(max-width: 880px) 100vw, 50vw" />
+            </figure>
+            <div className="faq-lista">
+              {FAQ.map((f) => (
+                <details key={f.d}>
+                  <summary>{f.d}</summary>
+                  <p>{f.r}</p>
+                </details>
+              ))}
+            </div>
           </div>
         </div>
       </section>

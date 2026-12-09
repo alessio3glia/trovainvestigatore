@@ -4,40 +4,53 @@ import { tutti } from '@/lib/contenuti'
 import Icona from './Icona'
 import Modulo from './Modulo'
 import MenuMobile from './MenuMobile'
+import { CREDITI } from '@/lib/foto'
 
-// La richiesta di preventivo: usata in fondo alle pagine e nella home.
+// Il segno del marchio: un sigillo con la serratura. Disegnato qui, non è un'icona generica.
+export function Sigillo({ size = 34 }: { size?: number }) {
+  return (
+    <svg className="sigillo" width={size} height={size} viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+      <circle cx="20" cy="20" r="14.5" fill="none" stroke="currentColor" strokeWidth="1" strokeDasharray="1.2 2.2" />
+      <circle cx="20" cy="17" r="4" fill="currentColor" />
+      <path d="M18.2 19.5h3.6l1.4 8.5h-6.4z" fill="currentColor" />
+    </svg>
+  )
+}
+
+// La richiesta di contatto: in fondo alle pagine e nella home. Il modulo (logica e campi) è in Modulo.tsx.
 export function Richiesta({ titolo }: { titolo?: string }) {
   const o = C.organizzazione
   return (
-    <section className="richiesta" id="preventivo">
-      <div className="w">
-        <div className="pannello-blu">
-          <div>
-            <span className="occhiello">Consulenza gratuita, senza impegno</span>
-            <h2>{titolo ?? 'Fatti seguire da un professionista, evita gli errori'}</h2>
-            <p className="sotto">{C.testoModulo}</p>
-            <ul className="garanzie">
-              <li>
-                <Icona n="pin" /> Un professionista della tua città
-              </li>
-              <li>
-                <Icona n="documento" /> Commercialisti, tecnici abilitati, agenzie per le pratiche
-              </li>
-              <li>
-                <Icona n="scudo" /> Gratis e senza impegno
-              </li>
-            </ul>
-            {o.email && (
-              <div className="contatto-riga">
-                <span className="ico">
-                  <Icona n="messaggio" />
-                </span>
-                <div>
-                  <small>Preferisci scrivere?</small>
-                  <a href={`mailto:${o.email}`}>{o.email}</a>
-                </div>
-              </div>
-            )}
+    <section className="richiesta" id="preventivo" aria-labelledby="richiesta-titolo">
+      <div className="w richiesta-griglia">
+        <div className="richiesta-testo">
+          <h2 id="richiesta-titolo">{titolo ?? 'Raccontaci di cosa hai bisogno. Il resto lo facciamo noi.'}</h2>
+          <p className="sotto">{C.testoModulo}</p>
+          <ul className="garanzie">
+            <li>
+              <Icona n="scudo" /> <span>Solo istituti con licenza del Prefetto verificata, adatti al tuo caso.</span>
+            </li>
+            <li>
+              <Icona n="lucchetto" /> <span>Nel modulo scrivi solo i tuoi dati, mai quelli della persona da controllare.</span>
+            </li>
+            <li>
+              <Icona n="penna" /> <span>La richiesta è gratuita. L’incarico lo firmi tu, per iscritto, con l’istituto.</span>
+            </li>
+          </ul>
+          {o.email && (
+            <p className="contatto-riga">
+              Preferisci scrivere? <a href={`mailto:${o.email}`}>{o.email}</a>
+            </p>
+          )}
+        </div>
+        <div className="richiesta-foglio">
+          <div className="foglio-testa">
+            <Sigillo size={30} />
+            <div>
+              <b>Richiesta riservata</b>
+              <small>Letta solo da chi seleziona gli istituti</small>
+            </div>
           </div>
           <Modulo />
         </div>
@@ -60,10 +73,8 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
       <header className="testata">
         <div className="w">
           <Link href="/" className="marchio" aria-label={`${C.nome}, pagina iniziale`}>
-            <span className="marchio-segno">
-              <Icona n="lente" size={20} />
-            </span>
-            {C.nome}
+            <Sigillo />
+            <span>{C.nome}</span>
           </Link>
           <nav aria-label="Menu principale" className="menu">
             <Link href="/indagini">Indagini</Link>
@@ -71,7 +82,7 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
             <Link href="/guide/quanto-costa-un-investigatore-privato">Costi</Link>
             {haLuoghi && <Link href={`/${C.luoghi.base}`}>Città</Link>}
             <a href="#preventivo" className="btn btn-pieno btn-piccolo">
-              <span className="solo-largo">Trova un investigatore</span>
+              <span className="solo-largo">Richiedi un contatto</span>
               <span className="solo-stretto">Contatto</span>
             </a>
           </nav>
@@ -97,10 +108,8 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
           <div className="piede-griglia">
             <div>
               <Link href="/" className="marchio">
-                <span className="marchio-segno">
-                  <Icona n="lente" size={20} />
-                </span>
-                {C.nome}
+                <Sigillo />
+                <span>{C.nome}</span>
               </Link>
               <p>{C.descrizione}</p>
             </div>
@@ -166,12 +175,24 @@ export default function Cornice({ html, children, modulo = true, titoloModulo }:
               <a href="/llms.txt">llms.txt</a>
             </span>
           </div>
-          <div className="piede-firma" aria-hidden="true" data-firma={C.nome} />
+          <p className="piede-crediti">
+            Fotografie:{' '}
+            {CREDITI.map((f, i) => (
+              <span key={f.id}>
+                {i ? ', ' : ''}
+                <a href={f.pagina} target="_blank" rel="noopener">
+                  {f.autore}
+                </a>{' '}
+                ({f.licenza})
+              </span>
+            ))}
+            , da Wikimedia Commons.
+          </p>
         </div>
       </footer>
       <div className="barra-mobile">
-        <span>Contatto gratuito</span>
-        <a href="#preventivo" className="btn btn-bianco">
+        <span>Richiesta riservata e gratuita</span>
+        <a href="#preventivo" className="btn btn-pieno">
           Richiedi
         </a>
       </div>

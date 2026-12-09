@@ -2,8 +2,10 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Cornice from '@/components/Cornice'
 import Icona from '@/components/Icona'
+import TestaPagina from '@/components/TestaPagina'
 import { tutti } from '@/lib/contenuti'
 import { CATEGORIE } from '@/lib/html'
+import { FOTO } from '@/lib/foto'
 import { descrizione, titolo } from '@/lib/seo'
 
 export const revalidate = 3600
@@ -18,49 +20,42 @@ const nome = (s?: string) => (s ?? '').replace(/^(una|uno|un’|un)\s*/i, '').re
 
 export default function Page() {
   const voci = tutti('attivita')
+  const gruppi = Object.entries(CATEGORIE)
+    .map(([k, t]) => ({ k, t, voci: voci.filter((v) => v.tema === k) }))
+    .filter((g) => g.voci.length)
   return (
     <Cornice>
-      <div className="testa-pagina">
-        <div className="w">
-          <div className="testa-pagina-pannello">
-            <nav className="percorso" aria-label="Percorso">
-              <Link href="/">Home</Link>
-              <span>/</span>
-              <span>Indagini</span>
-            </nav>
-            <h1>Di che indagine hai bisogno?</h1>
-            <p className="lead">
-              Ogni indagine ha i suoi limiti di legge e il suo modo di diventare prova. Scegli la tua: cosa può fare l’investigatore, cosa no, e quanto costa.
-            </p>
-          </div>
-        </div>
-      </div>
+      <TestaPagina
+        titolo="Di che indagine hai bisogno?"
+        percorso="Indagini"
+        foto={FOTO.archivio2}
+        lead="Ogni indagine ha i suoi limiti di legge e il suo modo di diventare prova. Scegli la tua: cosa può fare l’investigatore, cosa no, e quanto costa."
+      >
+        <nav className="salti" aria-label="Categorie">
+          {gruppi.map((g) => (
+            <a key={g.k} href={`#${g.k}`}>
+              {g.t}
+            </a>
+          ))}
+        </nav>
+      </TestaPagina>
       <section className="w elenco-sezione">
-        {Object.entries(CATEGORIE).map(([k, t]) => {
-          const del = voci.filter((v) => v.tema === k)
-          if (!del.length) return null
-          return (
-            <div className="cat-blocco" key={k} id={k}>
-              <h2>{t}</h2>
-              <div className="ademp-griglia">
-                {del.map((a) => (
-                  <Link href={a.url} className="ademp" key={a.url}>
-                    <span className="ademp-testa">
-                      <span className="ico">
-                        <Icona n={a.icona ?? 'negozio'} />
-                      </span>
-                    </span>
-                    <h3>{a.breve ?? nome(a.luogo)}</h3>
-                    <p>{a.dati[0]?.[1]}</p>
-                    <span className="ademp-ente">
-                      Cosa sapere <Icona n="freccia" size={14} />
-                    </span>
+        {gruppi.map((g) => (
+          <div className="cat-blocco indice-categoria" key={g.k} id={g.k}>
+            <h2>{g.t}</h2>
+            <ul className="indice-righe">
+              {g.voci.map((a) => (
+                <li key={a.url}>
+                  <Link href={a.url}>
+                    <span className="indice-nome">{a.breve ?? nome(a.luogo)}</span>
+                    <span className="indice-riga">{a.dati[0] && `${a.dati[0][0]}: ${a.dati[0][1]}`}</span>
+                    <Icona n="freccia" size={18} className="indice-vai" />
                   </Link>
-                ))}
-              </div>
-            </div>
-          )
-        })}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </section>
     </Cornice>
   )

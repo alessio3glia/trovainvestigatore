@@ -1,12 +1,14 @@
 import type { Metadata, Viewport } from 'next'
 import Script from 'next/script'
-import { Source_Sans_3 } from 'next/font/google'
+import { Hanken_Grotesk, Libre_Caslon_Text } from 'next/font/google'
 import { SITO_CONFIG as C, URL_SITO } from '@/sito.config'
 import './globals.css'
 import Rivela from '@/components/Rivela'
 
 // Caratteri scaricati al momento della build e serviti dal sito (nessuna richiesta a Google dal browser).
-const testo = Source_Sans_3({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
+// Libre Caslon per i titoli (il carattere degli atti e dei codici), Hanken Grotesk per il testo.
+const testo = Hanken_Grotesk({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap', variable: '--f-testo' })
+const titoli = Libre_Caslon_Text({ subsets: ['latin'], weight: ['400', '700'], style: ['normal', 'italic'], display: 'swap', variable: '--f-titoli' })
 
 export const metadata: Metadata = {
   metadataBase: new URL(URL_SITO),
@@ -22,7 +24,7 @@ export const metadata: Metadata = {
 }
 
 // Colore della barra del browser sul telefono.
-export const viewport: Viewport = { themeColor: '#1e5a73' }
+export const viewport: Viewport = { themeColor: '#17202b' }
 
 // Chi siamo, in formato leggibile da Google e dai motori AI (schema.org).
 const o = C.organizzazione
@@ -49,7 +51,7 @@ const ORG = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="it" className={testo.variable}>
+    <html lang="it" className={`${testo.variable} ${titoli.variable}`}>
       <body>
         {/* Animazioni di comparsa: attive solo con JavaScript, il contenuto resta visibile senza. */}
         <script

@@ -1,5 +1,6 @@
 // HTML delle pagine di contenuto. È HTML già pronto (server), così Google e le AI leggono tutto subito.
 import { SITO_CONFIG } from '@/sito.config'
+import { type Foto, imgFoto } from './foto'
 import { type Contenuto, correlati, dataIt, esc, foglie, jsonLd, ld, trova, tutti } from './contenuti'
 
 const C = SITO_CONFIG
@@ -15,7 +16,7 @@ function tabellaDati(c: Contenuto) {
 function laterale(c: Contenuto) {
   return `<aside class="laterale">
   ${tabellaDati(c)}
-  <div class="box-cta"><p>${esc(C.testoModulo)}</p><a class="btn btn-bianco" href="#preventivo">Trova un professionista</a></div>
+  <div class="box-cta"><p>${esc(C.testoModulo)}</p><a class="btn btn-bianco" href="#preventivo">Richiedi un contatto</a></div>
 </aside>`
 }
 
@@ -211,18 +212,19 @@ export function paginaServizio(c: Contenuto) {
 </div>`
 }
 
-export function paginaElenco(opts: { eyb: string; titolo: string; sotto: string; voci: Contenuto[]; filtri?: { href: string; nome: string; on: boolean }[]; percorso?: { href?: string; nome: string }[] }) {
+export function paginaElenco(opts: { eyb: string; titolo: string; sotto: string; voci: Contenuto[]; filtri?: { href: string; nome: string; on: boolean }[]; percorso?: { href?: string; nome: string }[]; foto?: Foto }) {
   const filtri = opts.filtri?.length
     ? `<nav class="temi" aria-label="Temi">${opts.filtri.map((f) => `<a href="${f.href}" class="${f.on ? 'on' : ''}">${esc(f.nome)}</a>`).join('')}</nav>`
     : ''
   const percorso = `<nav class="percorso" aria-label="Percorso"><a href="/">Home</a>${(opts.percorso ?? [{ nome: opts.titolo }])
     .map((p) => `<span>/</span>${p.href ? `<a href="${p.href}">${esc(p.nome)}</a>` : `<span>${esc(p.nome)}</span>`}`)
     .join('')}</nav>`
-  return `<div class="testa-pagina"><div class="w"><div class="testa-pagina-pannello">
+  const foto = opts.foto ? `<figure class="testa-foto">${imgFoto(opts.foto, { sizes: '(max-width: 880px) 100vw, 45vw', prima: true })}</figure>` : ''
+  return `<div class="testa-pagina${opts.foto ? ' con-foto' : ''}"><div class="w testa-pagina-griglia"><div class="testa-pagina-pannello">
   ${percorso}
   <h1>${esc(opts.titolo)}</h1>
   <p class="lead">${esc(opts.sotto)}</p>
-</div></div></div>
+</div>${foto}</div></div>
 <section class="w elenco-sezione">
   ${filtri}
   ${opts.voci.length ? `<h2 class="solo-lettori">${esc(opts.titolo)}: elenco</h2><div class="lista">${opts.voci.map(card).join('')}</div>` : '<p class="sub">I primi contenuti sono in arrivo.</p>'}
