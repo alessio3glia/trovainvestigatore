@@ -65,6 +65,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Effetti />
         {/* Vercel Web Analytics: senza cookie */}
         <Script src="/_vercel/insights/script.js" strategy="afterInteractive" />
+        {/* Cloudflare Web Analytics: statistiche senza cookie */}
+        <Script src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "88ee1fae69a14d0fb1dfdebceb6eb189"}' strategy="afterInteractive" />
       </body>
     </html>
   )

@@ -32,7 +32,7 @@ export default function Page() {
           <h2>I tuoi diritti</h2>
           <p>Puoi chiedere in ogni momento accesso, rettifica o cancellazione dei dati scrivendo a {o.email}, e puoi proporre reclamo al Garante privacy.</p>
           <h2>Statistiche</h2>
-          <p>Usiamo Vercel Web Analytics, che non usa cookie e raccoglie solo dati aggregati e anonimi.</p>
+          <p>Usiamo Vercel Web Analytics e Cloudflare Web Analytics, che non usano cookie e raccolgono solo dati aggregati e anonimi.</p>
         </div>
       </article>
     </Cornice>
