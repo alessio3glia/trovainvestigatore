@@ -1,5 +1,5 @@
 ---
-titolo: 'Investigatore privato per controllare i dipendenti: quando è legittimo'
+titolo: 'Investigatore per controllare i dipendenti: quando è legale'
 descrizione: 'Il datore di lavoro può incaricare un investigatore per accertare illeciti o frodi del dipendente, anche solo sospettati, fuori dalla prestazione lavorativa: assenze ingiustificate, false timbrature, uso privato dei mezzi aziendali. Non può usarlo per controllare come lavora (Statuto dei lavoratori, artt. 2-3; Cassazione, ordinanze 2565 e 3607 del 2025).'
 tema: lavoro
 breve: Controllo dipendenti

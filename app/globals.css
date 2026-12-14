@@ -715,3 +715,7 @@ body { background: #fff; }
   .ap-apertura > .apertura-foto { transform: none !important; }
   .indagine-tile img, .verifica-foto .carta-img img { transition: none; }
 }
+
+/* Invito a metà testo nelle guide */
+.corpo .cta-dentro { margin: 30px 0; }
+.corpo .cta-dentro p { margin: 0; }
